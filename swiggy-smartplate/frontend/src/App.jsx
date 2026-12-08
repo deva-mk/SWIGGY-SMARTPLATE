@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from "react";
+import React, { useCallback, useEffect, useState } from "react";
 import {
   LayoutDashboard, Sparkles, IndianRupee, MapPin, Layers3,
   BriefcaseBusiness, Store, FileText, Menu, X, Sun, Moon,
@@ -162,6 +162,10 @@ function Finder() {
   const [results, setResults] = useState(null);
   const [loading, setLoading] = useState(false);
   const [requestError,setRequestError]=useState("");
+  const [metadata,setMetadata]=useState(null);
+  useEffect(() => {
+    getJson("/api/metadata").then(setMetadata).catch((error) => setRequestError(error.message));
+  }, []);
   async function run(e) {
     e.preventDefault(); setLoading(true); setRequestError("");
     try {
@@ -179,19 +183,19 @@ function Finder() {
     <div className="split-layout">
       <form className="panel form-panel" onSubmit={run}>
         <h3>Find my best match</h3>
-        <label>Preferred locality<input value={form.locality} onChange={e=>setForm({...form,locality:e.target.value})} placeholder="e.g. Indiranagar" /></label>
+        <label>Preferred locality<input list="supported-localities" value={form.locality} onChange={e=>setForm({...form,locality:e.target.value})} placeholder="Enter any place" /><datalist id="supported-localities">{(metadata?.localities || []).map(place=><option key={place} value={place}/>)}</datalist></label>
         <label>Cuisine preference<input value={form.cuisine} onChange={e=>setForm({...form,cuisine:e.target.value})} placeholder="e.g. Biryani" /></label>
         <label>Minimum rating<input type="number" min="0" max="5" step=".1" value={form.min_rating} onChange={e=>setForm({...form,min_rating:e.target.value})} /></label>
         <label>Maximum budget (for two)<input type="number" min="100" value={form.max_budget} onChange={e=>setForm({...form,max_budget:e.target.value})} /></label>
         <label>Vegetarian preference<select value={form.vegetarian} onChange={e=>setForm({...form,vegetarian:e.target.value})}><option value="">No preference</option><option value="Yes">Vegetarian-supported listing</option></select></label>
         <button className="button primary wide" disabled={loading}><Sparkles size={17} />{loading ? "Ranking..." : "Find restaurants"}</button>
-        <div className="formula">Score = 40% rating + 30% affordability + 20% cuisine match + 10% locality match</div>
+        <div className="formula">Score = 40% rating + 30% affordability + 20% cuisine match + 10% locality match. {metadata?.coverage_note}</div>
       </form>
       <div className="panel results-panel">
         <h3>Recommended listings</h3>
         {requestError ? <EmptyState text={requestError} /> :
           !results ? <EmptyState text="Set preferences and find the strongest matches." /> :
-          results.items.length ? <div className="restaurant-list">{results.items.map((r,i)=><RestaurantCard key={r.id} item={r} rank={i+1} />)}</div> : <EmptyState />}
+          results.items.length ? <div className="restaurant-list">{results.items.map((r,i)=><RestaurantCard key={r.id} item={r} rank={i+1} />)}</div> : <EmptyState text={results.message || "No restaurants match these preferences. Try a higher budget or broader filters."} />}
       </div>
     </div>
   </>;
@@ -214,9 +218,9 @@ function RestaurantCard({ item, rank }) {
 }
 
 function ValueAnalyzer() {
-  const [data,setData]=useState(null);
-  useEffect(()=>{getJson("/api/value-analysis").then(setData)},[]);
-  if(!data) return <Loading />;
+  const {data,loading,error,retry}=useAnalytics("/api/value-analysis");
+  if(loading) return <Loading />;
+  if(error) return <FetchError error={error} retry={retry}/>;
   return <>
     <PageHeader eyebrow="PRICING INTELLIGENCE" title="Value-for-Money Analyzer" description="Score = 55% normalized rating + 45% affordability versus the dataset median cost" />
     <div className="chart-grid wide-cards">
@@ -236,9 +240,9 @@ function ValueAnalyzer() {
 }
 
 function LocalityPage() {
-  const [data,setData]=useState(null);
-  useEffect(()=>{getJson("/api/locality-analysis").then(setData)},[]);
-  if(!data) return <Loading />;
+  const {data,loading,error,retry}=useAnalytics("/api/locality-analysis");
+  if(loading) return <Loading />;
+  if(error) return <FetchError error={error} retry={retry}/>;
   return <>
     <PageHeader eyebrow="LOCATION INTELLIGENCE" title="Locality Intelligence" description="Supply, pricing, ratings and affordable choice across listed localities" />
     <ChartCard title="Restaurant availability" subtitle="Listings by locality">
@@ -251,9 +255,9 @@ function LocalityPage() {
 }
 
 function CuisinePage() {
-  const [data,setData]=useState(null);
-  useEffect(()=>{getJson("/api/cuisine-analysis").then(setData)},[]);
-  if(!data) return <Loading />;
+  const {data,loading,error,retry}=useAnalytics("/api/cuisine-analysis");
+  if(loading) return <Loading />;
+  if(error) return <FetchError error={error} retry={retry}/>;
   return <>
     <PageHeader eyebrow="SUPPLY GAP ANALYSIS" title="Cuisine Gap Detector" description={data.caveat}/>
     <div className="chart-grid">
@@ -269,9 +273,9 @@ function CuisinePage() {
 }
 
 function OpportunityPage() {
-  const [data,setData]=useState(null);
-  useEffect(()=>{getJson("/api/business-opportunities").then(setData)},[]);
-  if(!data) return <Loading />;
+  const {data,loading,error,retry}=useAnalytics("/api/business-opportunities");
+  if(loading) return <Loading />;
+  if(error) return <FetchError error={error} retry={retry}/>;
   return <>
     <PageHeader eyebrow="ONBOARDING PRIORITIES" title="Business Opportunities" description="Evidence-based listing opportunity signals" />
     <div className="insight-banner"><TrendingUp size={20}/><div><strong>Scoring method</strong><p>{data.method}</p></div></div>
@@ -289,7 +293,8 @@ function Explorer() {
   const [selected,setSelected]=useState([]);
   const [comparison,setComparison]=useState(null);
   const [detail,setDetail]=useState(null);
-  async function load(p=params){const q=new URLSearchParams({...p}); setData(await getJson(`/api/restaurants?${q}`));}
+  const [loadError,setLoadError]=useState("");
+  async function load(p=params){const q=new URLSearchParams({...p}); try {setData(await getJson(`/api/restaurants?${q}`)); setLoadError("");} catch(error) {setLoadError(error.message);}}
   useEffect(()=>{load()},[]);
   async function compare(){if(selected.length<2)return;setComparison(await postJson("/api/compare",{ids:selected}));}
   return <>
@@ -303,6 +308,7 @@ function Explorer() {
       <button className="button primary" onClick={()=>load({...params,page:1})}>Search</button>
       <button className="button secondary" disabled={selected.length<2} onClick={compare}>Compare {selected.length ? `(${selected.length})` : ""}</button>
     </div>
+    {loadError && <FetchError error={loadError} retry={()=>load(params)}/>}
     {data && (data.items.length ? <div className="explorer-grid">{data.items.map(r=><article className="explorer-card" key={r.id}>
       <label className="select-check"><input type="checkbox" checked={selected.includes(r.id)} onChange={()=>setSelected(selected.includes(r.id)?selected.filter(id=>id!==r.id):[...selected,r.id].slice(-5))}/><span>Select</span></label>
       <h3>{r.name}</h3><p><MapPin size={14}/>{r.locality}</p><p>{r.cuisines}</p>
@@ -346,5 +352,20 @@ function DataTable({columns,rows}) {
 }
 
 function Loading() { return <div className="loading"><div className="spinner"/><span>Loading analytics...</span></div>; }
+
+function useAnalytics(path) {
+  const [state,setState]=useState({data:null,loading:true,error:""});
+  const load=useCallback(async()=>{
+    setState({data:null,loading:true,error:""});
+    try { setState({data:await getJson(path),loading:false,error:""}); }
+    catch(error) { setState({data:null,loading:false,error:error.message || "Unable to load analytics."}); }
+  },[path]);
+  useEffect(()=>{load();},[load]);
+  return {...state,retry:load};
+}
+
+function FetchError({error,retry}) {
+  return <section className="panel fetch-error" role="alert"><strong>Could not load this dashboard.</strong><p>{error}</p><button className="button primary" onClick={retry}>Retry</button></section>;
+}
 
 export default App;

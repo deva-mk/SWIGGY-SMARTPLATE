@@ -14,7 +14,7 @@ from reportlab.lib.pagesizes import A4
 from reportlab.pdfgen import canvas
 
 from database import get_connection, init_db
-from analytics import cleaned_frame, filter_frame, value_score
+from analytics import cleaned_frame, filter_frame, value_score, resolve_localities
 
 BASE = Path(__file__).resolve().parents[1]
 CSV_PATH = BASE / "datasets" / "restaurant_market_proxy.csv"
@@ -70,6 +70,21 @@ class CompareRequest(BaseModel):
 @app.get("/api/health")
 def health():
     return {"status": "ok", "data_origin": "Synthetic demonstration sample", "dataset_label": "Restaurant market proxy dataset"}
+
+@app.get("/api/metadata")
+def metadata():
+    df = cleaned_frame(all_rows())
+    return {
+        "localities": sorted(df["locality"].dropna().unique().tolist()),
+        "cuisines": sorted({
+            cuisine.strip()
+            for value in df["cuisines"].dropna()
+            for cuisine in value.split(",")
+            if cuisine.strip()
+        }),
+        "coverage_note": "This demonstration dataset currently covers Bangalore localities only. Other places need source listings before recommendations can be made.",
+        "dataset_label": "Restaurant market proxy dataset",
+    }
 
 @app.get("/api/dashboard")
 def dashboard(
@@ -140,6 +155,16 @@ def restaurant_detail(restaurant_id: int):
 @app.post("/api/recommendations")
 def recommendations(req: RecommendationRequest):
     df = cleaned_frame(all_rows())
+    available_localities = sorted(df["locality"].dropna().unique().tolist())
+    matched_localities = resolve_localities(available_localities, req.locality) if req.locality else []
+    if req.locality and not matched_localities:
+        return {
+            "items": [],
+            "calculation": "Weighted score: 40% rating, 30% affordability, 20% cuisine match, 10% locality match",
+            "location_found": False,
+            "message": f"No listings for '{req.locality}' in the current restaurant-market proxy dataset. This demo currently covers Bangalore localities only.",
+            "available_localities": available_localities,
+        }
     df = filter_frame(df, req.locality, req.cuisine, req.min_rating, req.max_budget)
     df = df[df["rating"] > 0]
     if req.vegetarian:
@@ -149,7 +174,7 @@ def recommendations(req: RecommendationRequest):
 
     df = value_score(df)
     median_cost = df["approx_cost_for_two"].median()
-    locality_match = df["locality"].str.lower().eq((req.locality or "").lower()).astype(float) if req.locality else 1.0
+    locality_match = df["locality"].isin(matched_localities).astype(float) if req.locality else 1.0
     cuisine_match = df["cuisines"].str.lower().str.contains((req.cuisine or "").lower(), na=False).astype(float) if req.cuisine else 1.0
     rating_norm = ((df["rating"].fillna(0) - 2) / 3).clip(0, 1)
     affordability = (req.max_budget / df["approx_cost_for_two"].clip(lower=1)).clip(0, 1)
@@ -170,6 +195,8 @@ def recommendations(req: RecommendationRequest):
     return {
         "items": df.head(20).to_dict("records"),
         "calculation": "Transparent weighted score = 40% normalized rating + 30% budget affordability + 20% cuisine match + 10% locality match.",
+        "location_found": bool(matched_localities) if req.locality else None,
+        "matched_localities": matched_localities,
     }
 
 @app.get("/api/value-analysis")

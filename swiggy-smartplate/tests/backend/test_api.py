@@ -93,6 +93,44 @@ def test_recommendation_validation_and_empty():
     assert empty.status_code == 200
     assert empty.json()["items"] == []
 
+def test_location_case_partial_typo_and_out_of_coverage():
+    for location in ["indiranagar", "Indira", "Indranagar", "Indiranagar Bengaluru"]:
+        response = client.post(
+            "/api/recommendations",
+            json={"locality": location, "max_budget": 800},
+        )
+        assert response.status_code == 200
+        assert response.json()["items"]
+        assert "Indiranagar" in response.json()["matched_localities"]
+
+    city_search = client.post(
+        "/api/recommendations",
+        json={"locality": "Bengaluru", "max_budget": 800},
+    )
+    assert city_search.status_code == 200
+    assert city_search.json()["items"]
+
+    outside = client.post(
+        "/api/recommendations",
+        json={"locality": "Tiruppur", "max_budget": 800},
+    )
+    assert outside.status_code == 200
+    assert outside.json()["items"] == []
+    assert outside.json()["location_found"] is False
+    assert "Bangalore" in outside.json()["message"]
+    injection = client.get(
+        "/api/dashboard",
+        params={"locality": "Indiranagar' OR 1=1 --"},
+    )
+    assert injection.json()["kpis"]["total"] == 0
+
+def test_metadata_lists_supported_localities():
+    response = client.get("/api/metadata")
+    assert response.status_code == 200
+    assert "Indiranagar" in response.json()["localities"]
+    assert response.json()["cuisines"]
+    assert "Bangalore" in response.json()["coverage_note"]
+
 
 def test_analysis_endpoints():
     for path in ["/api/value-analysis", "/api/locality-analysis", "/api/cuisine-analysis", "/api/business-opportunities"]:
@@ -124,7 +162,3 @@ def test_pdf_exports():
         assert response.content.startswith(b"%PDF")
 
 
-def test_sql_injection_is_literal_filter():
-    response = client.get("/api/dashboard", params={"locality": "Indiranagar' OR 1=1 --"})
-    assert response.status_code == 200
-    assert response.json()["kpis"]["total"] == 0
