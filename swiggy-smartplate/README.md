@@ -1,5 +1,9 @@
 # SWIGGY SMARTPLATE
 
+## Live deployment
+
+Production: https://swiggy-smartplate.vercel.app
+
 SWIGGY SMARTPLATE is a complete FastAPI + React analytics and recommendation prototype for evaluating restaurant-listing markets.
 
 ## Important data notice
