@@ -2,17 +2,19 @@ services:
   - type: web
     name: swiggy-smartplate-api
     runtime: python
+    plan: free
     rootDir: swiggy-smartplate/backend
     buildCommand: pip install -r requirements.txt
     startCommand: cd app && uvicorn main:app --host 0.0.0.0 --port $PORT
     healthCheckPath: /api/health
     envVars:
       - key: PYTHON_VERSION
-        value: 3.14.0
+        value: 3.13.0
 
   - type: web
     name: swiggy-smartplate
     runtime: static
+    plan: free
     rootDir: swiggy-smartplate/frontend
     buildCommand: npm install && npm run build
     staticPublishPath: dist
