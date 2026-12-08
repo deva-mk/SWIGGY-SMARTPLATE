@@ -1,0 +1,598 @@
+id,name,rating,votes,locality,cuisines,approx_cost_for_two,online_order,table_booking,vegetarian,rest_type,data_origin
+1,The Royal Garden,4.1,439,Koramangala,North Indian,587,Yes,Yes,No,Casual Dining,Synthetic demonstration sample
+2,House of Kitchen,3.6,1738,HSR Layout,Mexican,193,Yes,Yes,No,Cloud Kitchen,Synthetic demonstration sample
+3,Fresh Kitchen,4.0,416,Marathahalli,"Fast Food, Italian",385,Yes,No,No,Cloud Kitchen,Synthetic demonstration sample
+4,Spice Grill,3.2,807,Koramangala,"Mexican, Andhra",222,No,No,Yes,Quick Bites,Synthetic demonstration sample
+5,The Royal Garden,4.2,1113,BTM Layout,"Fast Food, Bengali",489,Yes,No,No,Casual Dining,Synthetic demonstration sample
+6,Spice Kitchen,3.5,1348,Whitefield,"Continental, Andhra",424,Yes,No,No,Quick Bites,Synthetic demonstration sample
+7,Daily Corner,4.5,1640,HSR Layout,Desserts,385,Yes,Yes,Yes,Delivery,Synthetic demonstration sample
+8,Flavour Corner,4.1,1502,Malleshwaram,Fast Food,263,Yes,Yes,No,Quick Bites,Synthetic demonstration sample
+9,Bangalore Express,3.9,1583,Whitefield,"Healthy, Andhra",414,Yes,No,Yes,Quick Bites,Synthetic demonstration sample
+10,Savour Cafe,,1413,Koramangala,Healthy,585,Yes,No,Yes,Cafe,Synthetic demonstration sample
+11,Green Leaf Table,3.6,2099,Malleshwaram,"Kerala, South Indian",660,Yes,No,Yes,Delivery,Synthetic demonstration sample
+12,Spice Garden,4.1,1279,Indiranagar,"Desserts, North Indian",734,No,Yes,Yes,Cloud Kitchen,Synthetic demonstration sample
+13,Biryani Eats,4.2,696,Koramangala,"Kerala, Chinese",776,No,No,Yes,Casual Dining,Synthetic demonstration sample
+14,The Royal Table,3.4,2139,Jayanagar,Bengali,335,Yes,No,No,Delivery,Synthetic demonstration sample
+15,Spice Grill,3.9,148,HSR Layout,"North Indian, Andhra",585,Yes,Yes,Yes,Casual Dining,Synthetic demonstration sample
+16,Savour Table,,406,Bannerghatta Road,"Desserts, Italian",251,Yes,No,Yes,Quick Bites,Synthetic demonstration sample
+17,Savour Cafe,3.6,804,Koramangala,"North Indian, Bengali",619,Yes,Yes,No,Quick Bites,Synthetic demonstration sample
+18,House of Diner,3.8,80,Electronic City,Kerala,344,Yes,No,Yes,Casual Dining,Synthetic demonstration sample
+19,Corner Express,3.8,1883,BTM Layout,"North Indian, South Indian",540,Yes,No,No,Casual Dining,Synthetic demonstration sample
+20,Flavour Express,,1304,Jayanagar,Biryani,245,Yes,No,No,Quick Bites,Synthetic demonstration sample
+21,Biryani Diner,3.5,511,Whitefield,South Indian,411,Yes,Yes,Yes,Quick Bites,Synthetic demonstration sample
+22,Cloud Diner,3.7,856,BTM Layout,Healthy,150,Yes,Yes,Yes,Cafe,Synthetic demonstration sample
+23,Spice Express,,429,Electronic City,Cafe,416,Yes,No,Yes,Quick Bites,Synthetic demonstration sample
+24,Flavour Grill,,2186,HSR Layout,"Cafe, Mexican",678,No,Yes,Yes,Casual Dining,Synthetic demonstration sample
+25,Corner Table,3.6,1174,Jayanagar,South Indian,452,Yes,No,Yes,Cafe,Synthetic demonstration sample
+26,Green Leaf Crust,,1153,Malleshwaram,"Continental, North Indian",727,No,Yes,No,Cloud Kitchen,Synthetic demonstration sample
+27,Cloud Garden,4.6,630,Malleshwaram,"Andhra, North Indian",943,Yes,No,Yes,Quick Bites,Synthetic demonstration sample
+28,Spice Crust,2.9,1485,Jayanagar,Cafe,567,Yes,No,Yes,Cloud Kitchen,Synthetic demonstration sample
+29,Urban Cafe,2.9,745,Bannerghatta Road,"Andhra, Biryani",770,Yes,No,Yes,Cloud Kitchen,Synthetic demonstration sample
+30,Bangalore Table,4.5,1947,HSR Layout,"Fast Food, Kerala",850,Yes,No,No,Casual Dining,Synthetic demonstration sample
+31,Daily Express,4.1,304,HSR Layout,North Indian,370,Yes,No,No,Delivery,Synthetic demonstration sample
+32,Cloud Platter,,1107,Marathahalli,"North Indian, Cafe",627,Yes,No,No,Delivery,Synthetic demonstration sample
+33,Flavour Crust,,1806,Koramangala,Bengali,610,Yes,No,No,Casual Dining,Synthetic demonstration sample
+34,Fresh Crust,3.5,530,Marathahalli,"Bengali, Andhra",648,Yes,No,No,Cafe,Synthetic demonstration sample
+35,Flavour Kitchen,3.6,732,Malleshwaram,"Chinese, Andhra",844,Yes,Yes,No,Delivery,Synthetic demonstration sample
+36,House of Platter,4.0,1958,Bannerghatta Road,"Healthy, Continental",317,Yes,Yes,Yes,Delivery,Synthetic demonstration sample
+37,Urban Diner,4.3,835,Bannerghatta Road,"Cafe, Italian",452,No,No,Yes,Quick Bites,Synthetic demonstration sample
+38,Daily Platter,3.5,1592,Electronic City,Bengali,159,Yes,No,No,Quick Bites,Synthetic demonstration sample
+39,Green Leaf Corner,3.8,1040,BTM Layout,"Biryani, Kerala",351,Yes,No,Yes,Delivery,Synthetic demonstration sample
+40,Flavour Corner,3.4,2087,Marathahalli,Kerala,208,No,No,Yes,Cloud Kitchen,Synthetic demonstration sample
+41,Bangalore Bowl,3.5,2155,Electronic City,Fast Food,467,Yes,Yes,No,Cafe,Synthetic demonstration sample
+42,Flavour Corner,,896,Marathahalli,"Mexican, Chinese",459,Yes,Yes,No,Cloud Kitchen,Synthetic demonstration sample
+43,Cloud Grill,3.0,1578,BTM Layout,Kerala,292,Yes,No,Yes,Cloud Kitchen,Synthetic demonstration sample
+44,Savour Corner,2.9,2019,Malleshwaram,Andhra,678,Yes,No,Yes,Cloud Kitchen,Synthetic demonstration sample
+45,The Royal Crust,3.8,1633,Whitefield,"Italian, Chinese",727,Yes,No,No,Casual Dining,Synthetic demonstration sample
+46,Savour Grill,4.0,1572,Indiranagar,"Fast Food, Biryani",355,No,No,No,Delivery,Synthetic demonstration sample
+47,Spice Kitchen,3.2,147,Indiranagar,"Cafe, South Indian",629,Yes,Yes,Yes,Cloud Kitchen,Synthetic demonstration sample
+48,Biryani Platter,3.9,1530,Koramangala,Desserts,397,Yes,No,Yes,Casual Dining,Synthetic demonstration sample
+49,Corner Diner,3.6,1557,Jayanagar,South Indian,686,Yes,No,Yes,Casual Dining,Synthetic demonstration sample
+50,Biryani Kitchen,3.3,515,Koramangala,Andhra,779,Yes,No,Yes,Cafe,Synthetic demonstration sample
+51,Daily Corner,,2027,Koramangala,Mexican,839,Yes,No,No,Delivery,Synthetic demonstration sample
+52,Biryani Grill,3.7,1804,Jayanagar,Desserts,241,Yes,Yes,Yes,Quick Bites,Synthetic demonstration sample
+53,Green Leaf Corner,,1397,Jayanagar,"Continental, Mexican",197,Yes,No,No,Cafe,Synthetic demonstration sample
+54,Corner Eats,,802,Jayanagar,Desserts,453,Yes,No,Yes,Cloud Kitchen,Synthetic demonstration sample
+55,Bangalore Express,4.0,1016,Electronic City,Continental,494,Yes,No,No,Delivery,Synthetic demonstration sample
+56,Cloud Bowl,4.2,514,Marathahalli,Cafe,408,Yes,No,Yes,Casual Dining,Synthetic demonstration sample
+57,Spice Grill,4.5,2168,HSR Layout,Biryani,462,Yes,Yes,No,Quick Bites,Synthetic demonstration sample
+58,The Royal Kitchen,3.6,537,Malleshwaram,"Chinese, North Indian",203,Yes,No,No,Cloud Kitchen,Synthetic demonstration sample
+59,The Royal Garden,4.8,487,Marathahalli,Chinese,421,Yes,Yes,No,Casual Dining,Synthetic demonstration sample
+60,Bangalore Grill,4.4,944,Bannerghatta Road,"Fast Food, Biryani",668,No,No,No,Cafe,Synthetic demonstration sample
+61,The Royal Cafe,4.3,884,Bannerghatta Road,"Desserts, Kerala",691,Yes,No,Yes,Casual Dining,Synthetic demonstration sample
+62,Bangalore Bowl,3.9,1200,Indiranagar,"Bengali, Healthy",501,Yes,No,No,Delivery,Synthetic demonstration sample
+63,Fresh Garden,,602,HSR Layout,"Bengali, Biryani",227,Yes,No,Yes,Cafe,Synthetic demonstration sample
+64,Bangalore Bowl,2.8,2069,Electronic City,"South Indian, Cafe",271,Yes,No,Yes,Cafe,Synthetic demonstration sample
+65,Fresh Garden,3.6,104,Bannerghatta Road,"Fast Food, Biryani",778,Yes,No,No,Cloud Kitchen,Synthetic demonstration sample
+66,Bangalore Table,4.4,2034,Malleshwaram,"Healthy, Fast Food",655,Yes,No,Yes,Quick Bites,Synthetic demonstration sample
+67,Cloud Grill,5.0,170,Whitefield,"Cafe, Mexican",362,Yes,No,Yes,Cloud Kitchen,Synthetic demonstration sample
+68,Biryani Corner,,1712,Malleshwaram,Italian,377,Yes,No,No,Casual Dining,Synthetic demonstration sample
+69,House of Diner,,517,Jayanagar,"Mexican, Fast Food",180,Yes,No,No,Quick Bites,Synthetic demonstration sample
+70,Flavour Platter,3.9,650,Malleshwaram,"Bengali, South Indian",421,Yes,No,No,Cloud Kitchen,Synthetic demonstration sample
+71,The Royal Grill,4.6,2101,HSR Layout,Continental,150,Yes,No,Yes,Cafe,Synthetic demonstration sample
+72,Bangalore Table,4.2,2025,Malleshwaram,Fast Food,492,Yes,No,No,Cloud Kitchen,Synthetic demonstration sample
+73,House of Eats,3.8,1588,Electronic City,Cafe,518,Yes,No,Yes,Cloud Kitchen,Synthetic demonstration sample
+74,Biryani Table,3.6,171,BTM Layout,Healthy,349,No,No,Yes,Cloud Kitchen,Synthetic demonstration sample
+75,Fresh Table,,652,Koramangala,Mexican,719,Yes,No,No,Quick Bites,Synthetic demonstration sample
+76,The Royal Diner,3.6,2018,Marathahalli,Italian,150,Yes,No,Yes,Casual Dining,Synthetic demonstration sample
+77,Urban Kitchen,3.1,431,Koramangala,Bengali,607,Yes,Yes,No,Cafe,Synthetic demonstration sample
+78,Savour Garden,4.2,757,Marathahalli,"Bengali, Desserts",194,Yes,No,Yes,Delivery,Synthetic demonstration sample
+79,Green Leaf Bowl,4.0,1925,Whitefield,"Biryani, Cafe",188,Yes,No,No,Delivery,Synthetic demonstration sample
+80,Savour Corner,3.4,1257,Jayanagar,Healthy,379,Yes,No,Yes,Cafe,Synthetic demonstration sample
+81,Daily Platter,5.0,1641,Bannerghatta Road,Fast Food,294,No,No,No,Cloud Kitchen,Synthetic demonstration sample
+82,Daily Platter,3.6,798,Jayanagar,Kerala,316,Yes,No,Yes,Casual Dining,Synthetic demonstration sample
+83,The Royal Grill,4.3,1514,Koramangala,Healthy,486,Yes,No,Yes,Casual Dining,Synthetic demonstration sample
+84,Bangalore Grill,3.6,693,Whitefield,"Kerala, Cafe",150,Yes,No,Yes,Quick Bites,Synthetic demonstration sample
+85,House of Express,3.3,1647,Electronic City,"South Indian, Fast Food",566,Yes,No,Yes,Quick Bites,Synthetic demonstration sample
+86,The Royal Crust,3.2,1580,Jayanagar,"Mexican, Cafe",323,Yes,Yes,No,Delivery,Synthetic demonstration sample
+87,The Royal Cafe,3.4,1257,Marathahalli,"Desserts, South Indian",293,Yes,Yes,Yes,Cloud Kitchen,Synthetic demonstration sample
+88,Corner Cafe,4.2,1736,Koramangala,"South Indian, Desserts",761,No,No,Yes,Cloud Kitchen,Synthetic demonstration sample
+89,Cloud Bowl,4.6,909,Bannerghatta Road,Bengali,384,No,No,No,Cafe,Synthetic demonstration sample
+90,Biryani Kitchen,3.6,395,Indiranagar,"Bengali, South Indian",982,Yes,No,No,Casual Dining,Synthetic demonstration sample
+91,Biryani Kitchen,3.6,974,Bannerghatta Road,"Biryani, Italian",205,Yes,No,Yes,Casual Dining,Synthetic demonstration sample
+92,Spice Garden,,559,Malleshwaram,Fast Food,877,Yes,Yes,No,Quick Bites,Synthetic demonstration sample
+93,The Royal Corner,3.3,1502,Whitefield,"Andhra, South Indian",472,Yes,No,Yes,Quick Bites,Synthetic demonstration sample
+94,Corner Corner,4.1,1665,Malleshwaram,"Fast Food, North Indian",768,Yes,Yes,Yes,Delivery,Synthetic demonstration sample
+95,Biryani Express,3.4,1351,Whitefield,"South Indian, Healthy",307,Yes,No,Yes,Cloud Kitchen,Synthetic demonstration sample
+96,Spice Eats,3.3,900,Koramangala,Kerala,798,Yes,No,Yes,Cloud Kitchen,Synthetic demonstration sample
+97,The Royal Bowl,,1962,Koramangala,"Cafe, Andhra",564,Yes,No,Yes,Cafe,Synthetic demonstration sample
+98,House of Eats,3.6,1702,Whitefield,"Mexican, Desserts",199,No,No,No,Cafe,Synthetic demonstration sample
+99,Flavour Table,3.8,1995,Bannerghatta Road,"Fast Food, Healthy",330,Yes,Yes,Yes,Casual Dining,Synthetic demonstration sample
+100,Corner Grill,3.2,127,BTM Layout,Italian,432,Yes,Yes,No,Cafe,Synthetic demonstration sample
+101,Urban Bowl,3.7,601,Marathahalli,"Cafe, Chinese",259,Yes,Yes,Yes,Cloud Kitchen,Synthetic demonstration sample
+102,Green Leaf Cafe,3.0,367,Electronic City,"Cafe, Fast Food",344,Yes,Yes,Yes,Quick Bites,Synthetic demonstration sample
+103,Cloud Eats,3.9,1138,Jayanagar,Continental,249,Yes,No,No,Delivery,Synthetic demonstration sample
+104,Spice Cafe,,244,Electronic City,Mexican,556,Yes,No,No,Quick Bites,Synthetic demonstration sample
+105,House of Table,4.3,962,Indiranagar,Continental,666,Yes,No,No,Quick Bites,Synthetic demonstration sample
+106,The Royal Eats,3.4,1676,BTM Layout,"North Indian, Chinese",551,Yes,No,No,Delivery,Synthetic demonstration sample
+107,Flavour Bowl,4.2,453,Electronic City,Italian,279,Yes,No,No,Cafe,Synthetic demonstration sample
+108,House of Table,4.2,2193,HSR Layout,Cafe,780,Yes,No,Yes,Casual Dining,Synthetic demonstration sample
+109,House of Crust,4.1,328,HSR Layout,"South Indian, Fast Food",567,Yes,No,Yes,Delivery,Synthetic demonstration sample
+110,Daily Table,3.6,1343,Electronic City,Healthy,177,Yes,Yes,Yes,Cloud Kitchen,Synthetic demonstration sample
+111,Urban Table,4.0,1911,Jayanagar,"Kerala, North Indian",412,No,Yes,Yes,Quick Bites,Synthetic demonstration sample
+112,House of Garden,3.3,188,Bannerghatta Road,"Desserts, Continental",150,Yes,No,Yes,Cloud Kitchen,Synthetic demonstration sample
+113,Daily Cafe,4.1,1426,Malleshwaram,Chinese,150,Yes,No,Yes,Cloud Kitchen,Synthetic demonstration sample
+114,Biryani Kitchen,4.7,1606,Malleshwaram,Mexican,201,Yes,No,No,Quick Bites,Synthetic demonstration sample
+115,Biryani Crust,4.1,635,Marathahalli,South Indian,322,Yes,No,Yes,Cloud Kitchen,Synthetic demonstration sample
+116,Daily Platter,4.2,1365,Whitefield,Desserts,702,No,No,Yes,Delivery,Synthetic demonstration sample
+117,Spice Table,3.8,1285,Koramangala,Healthy,535,No,No,Yes,Casual Dining,Synthetic demonstration sample
+118,House of Garden,,2176,Whitefield,"Chinese, Italian",758,Yes,No,No,Casual Dining,Synthetic demonstration sample
+119,Corner Diner,,1812,Whitefield,Italian,169,No,No,No,Cloud Kitchen,Synthetic demonstration sample
+120,Bangalore Corner,2.8,814,HSR Layout,"Mexican, Italian",610,Yes,No,No,Delivery,Synthetic demonstration sample
+121,Bangalore Table,3.1,586,Malleshwaram,Bengali,695,Yes,Yes,Yes,Delivery,Synthetic demonstration sample
+122,Spice Corner,4.9,623,Koramangala,"Fast Food, Chinese",506,No,No,Yes,Cloud Kitchen,Synthetic demonstration sample
+123,Corner Crust,,939,Indiranagar,"Bengali, Biryani",488,Yes,Yes,No,Quick Bites,Synthetic demonstration sample
+124,Spice Cafe,3.3,41,Jayanagar,"Italian, Chinese",470,Yes,No,Yes,Delivery,Synthetic demonstration sample
+125,House of Garden,4.1,996,BTM Layout,South Indian,412,Yes,Yes,Yes,Cloud Kitchen,Synthetic demonstration sample
+126,Spice Garden,3.5,1213,Bannerghatta Road,"Mexican, Desserts",175,Yes,No,No,Quick Bites,Synthetic demonstration sample
+127,Savour Corner,3.6,2099,Malleshwaram,"Cafe, Desserts",151,Yes,No,Yes,Cafe,Synthetic demonstration sample
+128,Corner Table,4.0,444,Jayanagar,"Andhra, Italian",589,Yes,No,Yes,Cafe,Synthetic demonstration sample
+129,House of Corner,4.0,766,Whitefield,Italian,174,Yes,Yes,Yes,Casual Dining,Synthetic demonstration sample
+130,House of Crust,3.7,1959,Indiranagar,Cafe,150,Yes,No,Yes,Quick Bites,Synthetic demonstration sample
+131,Green Leaf Corner,4.0,1821,Marathahalli,"Fast Food, Bengali",258,Yes,No,No,Delivery,Synthetic demonstration sample
+132,Cloud Bowl,4.2,759,Jayanagar,"Kerala, Bengali",689,Yes,No,Yes,Cafe,Synthetic demonstration sample
+133,Cloud Garden,,1851,Electronic City,Desserts,486,No,Yes,Yes,Quick Bites,Synthetic demonstration sample
+134,Green Leaf Garden,4.5,675,Koramangala,Healthy,293,Yes,No,Yes,Casual Dining,Synthetic demonstration sample
+135,Cloud Table,4.2,152,Koramangala,Biryani,421,Yes,Yes,No,Casual Dining,Synthetic demonstration sample
+136,Bangalore Express,5.0,126,Malleshwaram,"Cafe, Andhra",428,Yes,No,Yes,Cafe,Synthetic demonstration sample
+137,Green Leaf Bowl,4.9,2031,Jayanagar,"Andhra, Desserts",362,Yes,No,Yes,Cloud Kitchen,Synthetic demonstration sample
+138,Flavour Express,3.5,1443,Koramangala,Kerala,705,Yes,No,Yes,Casual Dining,Synthetic demonstration sample
+139,Bangalore Kitchen,4.1,588,Whitefield,"Kerala, Biryani",576,Yes,No,Yes,Cloud Kitchen,Synthetic demonstration sample
+140,Biryani Bowl,4.1,1980,Malleshwaram,Chinese,696,Yes,No,No,Quick Bites,Synthetic demonstration sample
+141,Flavour Kitchen,4.7,765,Electronic City,Continental,203,No,No,Yes,Cafe,Synthetic demonstration sample
+142,Fresh Diner,5.0,2145,Whitefield,"Chinese, Kerala",554,Yes,No,No,Casual Dining,Synthetic demonstration sample
+143,Biryani Platter,3.4,651,Jayanagar,"Desserts, Mexican",294,No,No,Yes,Delivery,Synthetic demonstration sample
+144,Savour Garden,4.4,1104,Indiranagar,Italian,1067,Yes,No,No,Delivery,Synthetic demonstration sample
+145,The Royal Platter,3.9,1683,Jayanagar,Healthy,150,Yes,No,Yes,Cloud Kitchen,Synthetic demonstration sample
+146,Cloud Express,4.6,1434,Electronic City,"Biryani, Chinese",293,Yes,No,Yes,Cloud Kitchen,Synthetic demonstration sample
+147,Green Leaf Table,4.1,1593,Koramangala,"Fast Food, Chinese",750,No,No,No,Casual Dining,Synthetic demonstration sample
+148,Flavour Corner,,2057,Whitefield,Continental,150,No,Yes,No,Cafe,Synthetic demonstration sample
+149,The Royal Eats,3.4,1947,Indiranagar,"North Indian, Healthy",817,Yes,Yes,Yes,Cafe,Synthetic demonstration sample
+150,Flavour Corner,,1202,BTM Layout,"Cafe, North Indian",304,Yes,Yes,Yes,Delivery,Synthetic demonstration sample
+151,Cloud Cafe,4.4,1408,Bannerghatta Road,"South Indian, Chinese",178,Yes,No,Yes,Delivery,Synthetic demonstration sample
+152,Green Leaf Table,4.3,1891,Indiranagar,"North Indian, Kerala",427,No,No,No,Cloud Kitchen,Synthetic demonstration sample
+153,Corner Garden,3.5,2107,Bannerghatta Road,Andhra,254,Yes,No,Yes,Cafe,Synthetic demonstration sample
+154,Fresh Crust,3.4,129,Marathahalli,"Healthy, Bengali",150,Yes,No,Yes,Delivery,Synthetic demonstration sample
+155,Daily Diner,4.4,1577,HSR Layout,"Andhra, Continental",655,Yes,No,Yes,Quick Bites,Synthetic demonstration sample
+156,Bangalore Platter,4.4,1700,HSR Layout,"North Indian, Continental",701,Yes,No,No,Delivery,Synthetic demonstration sample
+157,Flavour Table,3.9,729,HSR Layout,"Mexican, Andhra",302,Yes,No,No,Cafe,Synthetic demonstration sample
+158,Corner Platter,4.2,1239,Bannerghatta Road,"Continental, Biryani",409,Yes,No,No,Delivery,Synthetic demonstration sample
+159,House of Cafe,3.6,1636,Jayanagar,"Fast Food, Andhra",150,Yes,No,No,Quick Bites,Synthetic demonstration sample
+160,Green Leaf Bowl,3.5,1130,Marathahalli,Continental,424,Yes,No,No,Casual Dining,Synthetic demonstration sample
+161,Corner Corner,4.2,430,Indiranagar,Healthy,588,Yes,No,Yes,Quick Bites,Synthetic demonstration sample
+162,House of Bowl,3.9,1196,Malleshwaram,"Chinese, Mexican",382,Yes,Yes,No,Quick Bites,Synthetic demonstration sample
+163,Corner Grill,4.8,1646,Whitefield,Bengali,683,No,Yes,No,Delivery,Synthetic demonstration sample
+164,Green Leaf Express,4.3,2167,Bannerghatta Road,South Indian,333,Yes,Yes,Yes,Quick Bites,Synthetic demonstration sample
+165,Biryani Crust,3.2,77,Marathahalli,Chinese,255,Yes,Yes,No,Cloud Kitchen,Synthetic demonstration sample
+166,Urban Grill,3.6,595,BTM Layout,"Mexican, Bengali",352,Yes,No,No,Cafe,Synthetic demonstration sample
+167,The Royal Corner,3.7,1492,Marathahalli,Fast Food,300,Yes,No,Yes,Delivery,Synthetic demonstration sample
+168,Bangalore Platter,4.1,567,Jayanagar,"Andhra, Fast Food",366,No,No,Yes,Delivery,Synthetic demonstration sample
+169,Flavour Platter,3.1,355,Electronic City,"Kerala, Healthy",525,Yes,No,Yes,Quick Bites,Synthetic demonstration sample
+170,The Royal Crust,4.4,693,Indiranagar,"Italian, Mexican",649,Yes,No,No,Quick Bites,Synthetic demonstration sample
+171,Daily Grill,4.0,1891,Malleshwaram,Continental,273,Yes,No,No,Quick Bites,Synthetic demonstration sample
+172,The Royal Corner,4.0,266,HSR Layout,"Desserts, Bengali",466,Yes,No,Yes,Casual Dining,Synthetic demonstration sample
+173,Daily Crust,4.5,1566,BTM Layout,Cafe,150,No,Yes,Yes,Cafe,Synthetic demonstration sample
+174,Fresh Corner,4.0,932,Koramangala,Chinese,482,Yes,No,No,Delivery,Synthetic demonstration sample
+175,Biryani Kitchen,,482,BTM Layout,"Italian, Continental",327,Yes,Yes,No,Delivery,Synthetic demonstration sample
+176,Spice Kitchen,3.7,201,Indiranagar,Continental,540,Yes,No,No,Casual Dining,Synthetic demonstration sample
+177,Green Leaf Crust,3.0,990,Bannerghatta Road,Cafe,485,Yes,No,Yes,Cafe,Synthetic demonstration sample
+178,Cloud Crust,3.1,1769,Indiranagar,Mexican,942,Yes,No,Yes,Cafe,Synthetic demonstration sample
+179,Corner Cafe,4.4,1007,BTM Layout,"Bengali, Continental",492,Yes,No,No,Delivery,Synthetic demonstration sample
+180,Bangalore Table,4.1,852,BTM Layout,Bengali,491,Yes,No,Yes,Casual Dining,Synthetic demonstration sample
+181,Daily Express,3.3,790,Indiranagar,"Fast Food, Healthy",176,Yes,Yes,No,Cafe,Synthetic demonstration sample
+182,Corner Diner,3.8,1981,Jayanagar,"North Indian, Fast Food",552,Yes,Yes,No,Cafe,Synthetic demonstration sample
+183,House of Platter,4.1,2120,Jayanagar,"Bengali, Andhra",362,Yes,No,No,Casual Dining,Synthetic demonstration sample
+184,Biryani Garden,3.3,86,Marathahalli,"Cafe, Healthy",621,Yes,No,Yes,Casual Dining,Synthetic demonstration sample
+185,Corner Crust,3.9,1402,Marathahalli,"Biryani, Fast Food",163,Yes,No,No,Cafe,Synthetic demonstration sample
+186,The Royal Crust,3.9,260,Whitefield,Chinese,150,Yes,Yes,No,Casual Dining,Synthetic demonstration sample
+187,Daily Crust,,1548,HSR Layout,South Indian,765,No,No,Yes,Cloud Kitchen,Synthetic demonstration sample
+188,Flavour Platter,3.9,1145,Indiranagar,"North Indian, Continental",853,Yes,No,No,Casual Dining,Synthetic demonstration sample
+189,Savour Bowl,4.4,1471,Koramangala,"South Indian, Fast Food",690,Yes,No,Yes,Delivery,Synthetic demonstration sample
+190,Savour Eats,,149,HSR Layout,"Andhra, Healthy",551,Yes,Yes,Yes,Quick Bites,Synthetic demonstration sample
+191,Urban Diner,3.5,410,Whitefield,"South Indian, Continental",367,Yes,No,Yes,Delivery,Synthetic demonstration sample
+192,Urban Diner,3.5,154,Electronic City,"Fast Food, South Indian",341,Yes,No,No,Cloud Kitchen,Synthetic demonstration sample
+193,House of Platter,3.5,1378,Koramangala,"Fast Food, Biryani",150,Yes,No,No,Cafe,Synthetic demonstration sample
+194,Cloud Kitchen,4.5,1644,Indiranagar,"South Indian, Chinese",342,Yes,No,Yes,Cloud Kitchen,Synthetic demonstration sample
+195,House of Diner,,1576,Electronic City,"Biryani, Continental",166,Yes,Yes,No,Casual Dining,Synthetic demonstration sample
+196,Urban Grill,,1497,BTM Layout,Andhra,502,Yes,No,Yes,Quick Bites,Synthetic demonstration sample
+197,Cloud Express,,443,Whitefield,"South Indian, Mexican",251,Yes,No,Yes,Cafe,Synthetic demonstration sample
+198,Savour Cafe,3.1,1014,BTM Layout,"North Indian, Continental",456,Yes,No,Yes,Cloud Kitchen,Synthetic demonstration sample
+199,Spice Platter,4.1,335,Whitefield,"South Indian, Cafe",274,Yes,No,Yes,Casual Dining,Synthetic demonstration sample
+200,Cloud Corner,3.7,1576,Electronic City,"South Indian, North Indian",538,Yes,No,Yes,Delivery,Synthetic demonstration sample
+201,Corner Crust,4.2,1651,Whitefield,"Fast Food, Kerala",532,Yes,No,No,Casual Dining,Synthetic demonstration sample
+202,Daily Express,4.0,838,Marathahalli,"Bengali, Italian",357,Yes,No,No,Casual Dining,Synthetic demonstration sample
+203,Green Leaf Crust,4.2,1695,Electronic City,"Kerala, Andhra",689,Yes,Yes,Yes,Casual Dining,Synthetic demonstration sample
+204,Corner Eats,3.8,1661,BTM Layout,"Kerala, Continental",601,Yes,No,Yes,Cafe,Synthetic demonstration sample
+205,Biryani Kitchen,4.3,1474,Malleshwaram,Desserts,861,Yes,No,Yes,Cloud Kitchen,Synthetic demonstration sample
+206,Corner Garden,4.0,2144,Marathahalli,"Kerala, North Indian",530,Yes,No,Yes,Cloud Kitchen,Synthetic demonstration sample
+207,The Royal Bowl,3.8,1230,Bannerghatta Road,"Andhra, Cafe",649,No,No,Yes,Cafe,Synthetic demonstration sample
+208,Corner Corner,3.8,419,Jayanagar,"Cafe, Biryani",280,Yes,No,Yes,Quick Bites,Synthetic demonstration sample
+209,Cloud Express,3.6,1019,Indiranagar,"Italian, South Indian",499,Yes,No,No,Cloud Kitchen,Synthetic demonstration sample
+210,Urban Platter,3.9,828,Whitefield,Chinese,434,Yes,Yes,No,Quick Bites,Synthetic demonstration sample
+211,Fresh Crust,3.7,827,Bannerghatta Road,South Indian,265,No,No,Yes,Cafe,Synthetic demonstration sample
+212,Corner Grill,3.6,1895,Bannerghatta Road,Bengali,291,No,No,No,Casual Dining,Synthetic demonstration sample
+213,Biryani Cafe,4.5,2112,Marathahalli,"South Indian, Chinese",540,Yes,No,Yes,Cloud Kitchen,Synthetic demonstration sample
+214,Green Leaf Cafe,3.7,703,Malleshwaram,Andhra,656,Yes,No,Yes,Quick Bites,Synthetic demonstration sample
+215,Bangalore Eats,2.7,2090,Marathahalli,"North Indian, Fast Food",612,Yes,No,No,Casual Dining,Synthetic demonstration sample
+216,Green Leaf Corner,4.0,940,Koramangala,"Desserts, Italian",594,Yes,No,Yes,Cloud Kitchen,Synthetic demonstration sample
+217,House of Platter,4.4,1522,Malleshwaram,"Mexican, South Indian",499,Yes,Yes,No,Cloud Kitchen,Synthetic demonstration sample
+218,Cloud Bowl,3.4,152,Koramangala,Andhra,584,Yes,No,Yes,Casual Dining,Synthetic demonstration sample
+219,Green Leaf Diner,3.0,1773,HSR Layout,Kerala,350,Yes,No,Yes,Delivery,Synthetic demonstration sample
+220,Flavour Crust,5.0,1218,Marathahalli,"Mexican, Desserts",672,Yes,Yes,No,Cloud Kitchen,Synthetic demonstration sample
+221,Spice Crust,4.5,1042,Indiranagar,Fast Food,894,Yes,Yes,No,Cafe,Synthetic demonstration sample
+222,Cloud Corner,3.1,1670,BTM Layout,"Bengali, Andhra",487,No,No,No,Quick Bites,Synthetic demonstration sample
+223,Savour Diner,3.3,279,Koramangala,Andhra,330,No,No,Yes,Cloud Kitchen,Synthetic demonstration sample
+224,Daily Kitchen,4.4,2007,Jayanagar,Cafe,324,Yes,No,Yes,Cloud Kitchen,Synthetic demonstration sample
+225,Corner Cafe,4.3,1772,Indiranagar,South Indian,705,No,No,Yes,Cafe,Synthetic demonstration sample
+226,Daily Grill,,697,Koramangala,"Healthy, South Indian",213,Yes,No,Yes,Cloud Kitchen,Synthetic demonstration sample
+227,Bangalore Kitchen,3.9,946,Koramangala,"Andhra, Biryani",452,Yes,No,Yes,Quick Bites,Synthetic demonstration sample
+228,Cloud Grill,,439,BTM Layout,"Andhra, South Indian",415,Yes,No,Yes,Casual Dining,Synthetic demonstration sample
+229,Daily Platter,3.7,1458,Whitefield,"South Indian, North Indian",385,Yes,No,Yes,Cloud Kitchen,Synthetic demonstration sample
+230,Savour Table,4.0,1592,HSR Layout,South Indian,580,Yes,Yes,Yes,Quick Bites,Synthetic demonstration sample
+231,Fresh Diner,3.5,129,HSR Layout,Mexican,478,Yes,No,No,Cloud Kitchen,Synthetic demonstration sample
+232,Daily Garden,3.7,481,Jayanagar,"Healthy, Italian",675,Yes,No,Yes,Quick Bites,Synthetic demonstration sample
+233,House of Bowl,4.1,727,Marathahalli,"Cafe, Healthy",227,Yes,Yes,Yes,Cafe,Synthetic demonstration sample
+234,Savour Eats,3.7,1193,HSR Layout,North Indian,716,Yes,Yes,No,Delivery,Synthetic demonstration sample
+235,Green Leaf Express,4.4,852,Malleshwaram,"Desserts, South Indian",432,Yes,No,Yes,Quick Bites,Synthetic demonstration sample
+236,Biryani Garden,,1799,Jayanagar,"Andhra, Biryani",534,Yes,No,Yes,Casual Dining,Synthetic demonstration sample
+237,Corner Grill,3.6,1440,Koramangala,North Indian,538,Yes,Yes,No,Cafe,Synthetic demonstration sample
+238,Corner Garden,,2165,Koramangala,Kerala,450,Yes,No,Yes,Delivery,Synthetic demonstration sample
+239,The Royal Diner,4.1,441,Marathahalli,"North Indian, Healthy",479,Yes,Yes,No,Quick Bites,Synthetic demonstration sample
+240,Corner Crust,3.7,164,HSR Layout,"North Indian, Continental",628,Yes,No,No,Cloud Kitchen,Synthetic demonstration sample
+241,Urban Eats,3.7,235,Marathahalli,Fast Food,344,Yes,No,No,Cafe,Synthetic demonstration sample
+242,Spice Corner,3.9,1264,Jayanagar,"Cafe, Mexican",587,Yes,No,Yes,Casual Dining,Synthetic demonstration sample
+243,Cloud Crust,4.8,117,Malleshwaram,Kerala,835,No,No,Yes,Cafe,Synthetic demonstration sample
+244,Spice Eats,3.2,445,Indiranagar,Kerala,785,Yes,Yes,Yes,Casual Dining,Synthetic demonstration sample
+245,Corner Bowl,3.5,1545,Jayanagar,"South Indian, Fast Food",645,Yes,No,Yes,Cloud Kitchen,Synthetic demonstration sample
+246,Cloud Eats,4.3,989,Koramangala,Desserts,150,Yes,No,Yes,Cafe,Synthetic demonstration sample
+247,Bangalore Table,4.5,466,Electronic City,"Fast Food, Biryani",583,Yes,No,Yes,Casual Dining,Synthetic demonstration sample
+249,Savour Corner,,732,HSR Layout,"Cafe, North Indian",436,Yes,No,Yes,Quick Bites,Synthetic demonstration sample
+250,Savour Table,3.9,930,Electronic City,South Indian,412,Yes,No,Yes,Quick Bites,Synthetic demonstration sample
+251,The Royal Table,3.9,1836,Bannerghatta Road,"Desserts, South Indian",504,Yes,No,Yes,Quick Bites,Synthetic demonstration sample
+252,Spice Cafe,3.9,1767,Whitefield,"Desserts, Kerala",439,Yes,No,Yes,Casual Dining,Synthetic demonstration sample
+253,Bangalore Kitchen,4.3,1707,Indiranagar,Desserts,567,Yes,No,Yes,Cloud Kitchen,Synthetic demonstration sample
+254,House of Platter,3.7,99,HSR Layout,Healthy,209,Yes,No,Yes,Cloud Kitchen,Synthetic demonstration sample
+255,House of Grill,,917,Marathahalli,"Desserts, Bengali",421,Yes,No,Yes,Delivery,Synthetic demonstration sample
+256,Fresh Express,4.1,1035,Marathahalli,Kerala,438,Yes,No,Yes,Quick Bites,Synthetic demonstration sample
+257,Biryani Table,3.4,731,HSR Layout,Desserts,569,Yes,No,Yes,Delivery,Synthetic demonstration sample
+258,House of Corner,3.6,791,Indiranagar,Andhra,851,Yes,Yes,Yes,Quick Bites,Synthetic demonstration sample
+259,Green Leaf Table,3.9,1378,Koramangala,"North Indian, Fast Food",861,Yes,No,No,Cafe,Synthetic demonstration sample
+260,Cloud Platter,3.4,2175,Indiranagar,"North Indian, Kerala",917,No,No,No,Quick Bites,Synthetic demonstration sample
+261,Flavour Platter,3.3,2015,Marathahalli,"Fast Food, Chinese",405,No,No,Yes,Cafe,Synthetic demonstration sample
+262,Corner Kitchen,4.2,1226,HSR Layout,Healthy,593,No,No,Yes,Cloud Kitchen,Synthetic demonstration sample
+263,Bangalore Cafe,3.3,924,Bannerghatta Road,"North Indian, Bengali",862,Yes,Yes,Yes,Cafe,Synthetic demonstration sample
+264,Spice Platter,3.6,1395,Marathahalli,Chinese,752,Yes,Yes,No,Quick Bites,Synthetic demonstration sample
+265,Flavour Eats,4.0,1715,Indiranagar,"North Indian, Kerala",436,Yes,No,No,Delivery,Synthetic demonstration sample
+266,Cloud Cafe,3.5,1325,HSR Layout,"Chinese, Italian",612,No,Yes,Yes,Quick Bites,Synthetic demonstration sample
+267,Green Leaf Garden,3.4,1786,Malleshwaram,"South Indian, Healthy",805,No,Yes,Yes,Quick Bites,Synthetic demonstration sample
+268,The Royal Kitchen,4.2,1106,Marathahalli,Biryani,233,Yes,No,No,Cloud Kitchen,Synthetic demonstration sample
+269,Green Leaf Crust,4.3,1987,Whitefield,"North Indian, Continental",800,Yes,Yes,Yes,Quick Bites,Synthetic demonstration sample
+270,Savour Table,3.6,1607,Jayanagar,"Kerala, Continental",578,Yes,Yes,Yes,Cloud Kitchen,Synthetic demonstration sample
+271,Flavour Eats,,416,Electronic City,"Fast Food, Cafe",307,No,No,No,Delivery,Synthetic demonstration sample
+272,Fresh Bowl,4.1,1964,Indiranagar,"Italian, Mexican",305,Yes,No,No,Quick Bites,Synthetic demonstration sample
+273,House of Corner,3.2,623,Malleshwaram,Desserts,636,Yes,No,Yes,Casual Dining,Synthetic demonstration sample
+274,Corner Bowl,3.8,625,HSR Layout,"Chinese, South Indian",740,Yes,No,No,Delivery,Synthetic demonstration sample
+275,Green Leaf Cafe,3.8,2160,Marathahalli,"Italian, Continental",451,Yes,No,Yes,Quick Bites,Synthetic demonstration sample
+276,Fresh Eats,2.9,1428,Koramangala,Desserts,693,Yes,No,Yes,Cloud Kitchen,Synthetic demonstration sample
+277,Cloud Platter,,1665,Indiranagar,"Chinese, Biryani",297,Yes,No,No,Cafe,Synthetic demonstration sample
+278,Spice Cafe,4.2,2033,Marathahalli,"North Indian, Italian",379,Yes,No,No,Cafe,Synthetic demonstration sample
+279,House of Express,4.1,1687,Jayanagar,"Andhra, Healthy",635,No,No,Yes,Delivery,Synthetic demonstration sample
+280,Urban Cafe,4.3,2167,Whitefield,"South Indian, Desserts",189,Yes,No,Yes,Quick Bites,Synthetic demonstration sample
+281,The Royal Crust,3.5,1921,HSR Layout,"North Indian, Bengali",461,Yes,No,No,Delivery,Synthetic demonstration sample
+282,Corner Platter,3.9,1430,Electronic City,Chinese,186,Yes,Yes,No,Quick Bites,Synthetic demonstration sample
+283,Savour Express,3.6,942,Whitefield,Italian,868,Yes,No,No,Quick Bites,Synthetic demonstration sample
+285,Daily Table,4.4,1646,Marathahalli,"Continental, Mexican",356,Yes,No,Yes,Cafe,Synthetic demonstration sample
+286,Fresh Crust,4.2,1351,Jayanagar,"Healthy, South Indian",377,Yes,No,Yes,Cafe,Synthetic demonstration sample
+287,Corner Kitchen,3.3,1675,HSR Layout,"Chinese, Fast Food",825,Yes,No,No,Cafe,Synthetic demonstration sample
+288,Daily Express,3.1,797,BTM Layout,"Bengali, North Indian",150,Yes,No,No,Cafe,Synthetic demonstration sample
+289,Corner Grill,3.0,761,Malleshwaram,Fast Food,778,Yes,No,No,Casual Dining,Synthetic demonstration sample
+290,Cloud Table,4.8,1742,Marathahalli,"Healthy, Cafe",487,Yes,No,Yes,Quick Bites,Synthetic demonstration sample
+291,The Royal Crust,3.3,311,Electronic City,North Indian,150,Yes,No,No,Quick Bites,Synthetic demonstration sample
+292,Green Leaf Bowl,5.0,1894,Whitefield,Chinese,150,Yes,No,No,Casual Dining,Synthetic demonstration sample
+293,Green Leaf Corner,4.7,710,Marathahalli,"Healthy, Continental",381,Yes,No,Yes,Casual Dining,Synthetic demonstration sample
+294,Corner Table,,1590,Bannerghatta Road,Bengali,150,No,No,No,Delivery,Synthetic demonstration sample
+295,Flavour Garden,3.6,1430,HSR Layout,North Indian,396,Yes,Yes,Yes,Quick Bites,Synthetic demonstration sample
+296,Cloud Diner,3.6,568,Jayanagar,"Fast Food, Desserts",313,Yes,No,No,Cloud Kitchen,Synthetic demonstration sample
+297,Daily Kitchen,3.9,2086,Indiranagar,"Biryani, Chinese",574,Yes,No,No,Delivery,Synthetic demonstration sample
+298,Bangalore Eats,,100,Bannerghatta Road,North Indian,521,Yes,Yes,Yes,Casual Dining,Synthetic demonstration sample
+299,Fresh Garden,3.9,433,HSR Layout,Andhra,735,Yes,Yes,Yes,Quick Bites,Synthetic demonstration sample
+300,Spice Grill,4.7,2058,Malleshwaram,Andhra,450,No,No,Yes,Cafe,Synthetic demonstration sample
+301,Daily Bowl,3.9,1988,BTM Layout,"Fast Food, Desserts",289,No,No,Yes,Cloud Kitchen,Synthetic demonstration sample
+302,Bangalore Grill,4.2,1068,Whitefield,South Indian,768,Yes,Yes,Yes,Casual Dining,Synthetic demonstration sample
+303,Urban Kitchen,,494,Indiranagar,"Italian, Kerala",450,No,No,No,Casual Dining,Synthetic demonstration sample
+304,Cloud Cafe,3.7,400,Marathahalli,Cafe,563,Yes,No,Yes,Cloud Kitchen,Synthetic demonstration sample
+305,Urban Cafe,,703,Jayanagar,"Italian, Continental",544,Yes,No,No,Cloud Kitchen,Synthetic demonstration sample
+306,Corner Cafe,4.2,138,Bannerghatta Road,"Healthy, Desserts",310,Yes,No,Yes,Cloud Kitchen,Synthetic demonstration sample
+307,Biryani Diner,4.5,2169,Electronic City,"North Indian, Andhra",293,No,No,No,Cafe,Synthetic demonstration sample
+308,Daily Eats,3.5,1038,Malleshwaram,Mexican,354,Yes,No,No,Delivery,Synthetic demonstration sample
+309,Bangalore Table,4.6,2050,Indiranagar,North Indian,817,Yes,No,Yes,Quick Bites,Synthetic demonstration sample
+310,Bangalore Bowl,4.5,342,Malleshwaram,Biryani,231,No,No,No,Quick Bites,Synthetic demonstration sample
+311,House of Garden,4.1,20,Electronic City,Andhra,533,No,No,Yes,Delivery,Synthetic demonstration sample
+312,Cloud Express,4.0,242,Malleshwaram,Biryani,333,Yes,No,No,Cafe,Synthetic demonstration sample
+313,Cloud Platter,4.3,1215,Electronic City,"South Indian, Andhra",422,Yes,No,Yes,Cloud Kitchen,Synthetic demonstration sample
+314,Savour Diner,3.6,822,Whitefield,Italian,461,Yes,No,No,Cafe,Synthetic demonstration sample
+315,Biryani Express,3.3,1865,Koramangala,"Kerala, Healthy",754,Yes,No,Yes,Delivery,Synthetic demonstration sample
+316,Corner Garden,3.4,2102,Indiranagar,Mexican,706,Yes,No,No,Quick Bites,Synthetic demonstration sample
+317,Biryani Platter,3.5,1595,BTM Layout,Healthy,556,Yes,Yes,Yes,Cafe,Synthetic demonstration sample
+318,Cloud Platter,4.3,2118,Jayanagar,Continental,628,Yes,No,No,Casual Dining,Synthetic demonstration sample
+319,Green Leaf Express,4.3,563,HSR Layout,Biryani,460,Yes,No,No,Quick Bites,Synthetic demonstration sample
+320,Urban Express,3.6,1191,Marathahalli,"Mexican, Healthy",692,Yes,No,No,Quick Bites,Synthetic demonstration sample
+321,House of Grill,4.2,1046,Indiranagar,"Biryani, Italian",665,Yes,No,Yes,Cafe,Synthetic demonstration sample
+322,Flavour Eats,3.3,938,Electronic City,South Indian,298,Yes,No,Yes,Cafe,Synthetic demonstration sample
+323,Biryani Corner,,240,Indiranagar,"Bengali, Italian",765,No,No,No,Cafe,Synthetic demonstration sample
+324,Daily Bowl,4.6,812,Bannerghatta Road,Mexican,535,Yes,Yes,Yes,Delivery,Synthetic demonstration sample
+325,Green Leaf Kitchen,,1064,Koramangala,"Bengali, Fast Food",460,Yes,No,No,Quick Bites,Synthetic demonstration sample
+326,Flavour Diner,,1486,Bannerghatta Road,Italian,196,No,No,No,Delivery,Synthetic demonstration sample
+327,Fresh Diner,4.0,893,Whitefield,"Bengali, Continental",598,No,No,No,Cloud Kitchen,Synthetic demonstration sample
+328,Biryani Garden,3.7,1437,Malleshwaram,Italian,465,Yes,Yes,No,Cafe,Synthetic demonstration sample
+329,Flavour Table,,1178,BTM Layout,Kerala,244,Yes,No,Yes,Cloud Kitchen,Synthetic demonstration sample
+330,Flavour Express,4.4,413,Indiranagar,Fast Food,662,Yes,Yes,No,Casual Dining,Synthetic demonstration sample
+331,Corner Crust,3.0,1802,BTM Layout,"Italian, Mexican",573,Yes,No,No,Cafe,Synthetic demonstration sample
+332,Savour Eats,3.3,952,Indiranagar,"South Indian, Biryani",645,Yes,No,Yes,Cafe,Synthetic demonstration sample
+333,Corner Bowl,3.7,279,Indiranagar,Bengali,229,Yes,No,No,Cafe,Synthetic demonstration sample
+334,Flavour Diner,3.6,146,Jayanagar,"Desserts, Italian",628,Yes,No,Yes,Delivery,Synthetic demonstration sample
+335,Urban Express,3.0,1548,Jayanagar,"Healthy, Andhra",838,No,Yes,Yes,Quick Bites,Synthetic demonstration sample
+336,Corner Platter,3.6,1268,Indiranagar,Desserts,150,Yes,No,Yes,Delivery,Synthetic demonstration sample
+337,Urban Express,3.6,762,Whitefield,"Chinese, Healthy",546,Yes,No,No,Cafe,Synthetic demonstration sample
+338,The Royal Grill,3.3,1482,Koramangala,"Fast Food, Kerala",150,Yes,No,No,Cafe,Synthetic demonstration sample
+339,Green Leaf Kitchen,4.4,1512,Electronic City,"Continental, Andhra",319,Yes,No,No,Cloud Kitchen,Synthetic demonstration sample
+340,Bangalore Express,2.9,1915,Jayanagar,"Italian, Healthy",415,Yes,No,No,Quick Bites,Synthetic demonstration sample
+341,Flavour Crust,3.6,333,Jayanagar,Italian,557,Yes,No,No,Cloud Kitchen,Synthetic demonstration sample
+342,Savour Diner,3.7,1953,Bannerghatta Road,Biryani,217,No,No,Yes,Cafe,Synthetic demonstration sample
+343,Biryani Crust,4.2,998,Whitefield,"Continental, South Indian",288,Yes,No,No,Cloud Kitchen,Synthetic demonstration sample
+344,Cloud Kitchen,3.5,618,Whitefield,Chinese,150,Yes,No,No,Quick Bites,Synthetic demonstration sample
+345,Bangalore Kitchen,4.9,1499,Jayanagar,"Cafe, Andhra",571,Yes,No,Yes,Quick Bites,Synthetic demonstration sample
+346,Savour Table,3.5,732,Malleshwaram,Healthy,620,Yes,No,Yes,Quick Bites,Synthetic demonstration sample
+347,Biryani Kitchen,3.8,1433,Malleshwaram,"Fast Food, Biryani",322,Yes,Yes,No,Casual Dining,Synthetic demonstration sample
+348,The Royal Crust,4.1,1503,HSR Layout,"South Indian, Cafe",543,Yes,No,Yes,Quick Bites,Synthetic demonstration sample
+349,Urban Cafe,,1703,Electronic City,"Healthy, Biryani",192,Yes,Yes,Yes,Delivery,Synthetic demonstration sample
+350,Biryani Crust,4.2,1680,Indiranagar,"Desserts, Chinese",554,Yes,No,Yes,Cafe,Synthetic demonstration sample
+351,House of Cafe,3.6,1702,Koramangala,"Biryani, Mexican",684,Yes,No,No,Casual Dining,Synthetic demonstration sample
+352,Flavour Crust,,561,Marathahalli,Continental,586,Yes,Yes,No,Quick Bites,Synthetic demonstration sample
+353,Bangalore Crust,3.3,2196,Whitefield,Continental,150,Yes,No,Yes,Quick Bites,Synthetic demonstration sample
+354,Biryani Platter,3.4,1994,BTM Layout,"Mexican, North Indian",347,No,No,No,Delivery,Synthetic demonstration sample
+355,Savour Grill,2.8,363,Koramangala,"Bengali, Mexican",636,Yes,No,No,Quick Bites,Synthetic demonstration sample
+356,Savour Crust,4.1,1313,Bannerghatta Road,"Mexican, North Indian",348,Yes,Yes,Yes,Delivery,Synthetic demonstration sample
+357,House of Express,3.8,854,BTM Layout,"Desserts, Fast Food",578,Yes,No,Yes,Delivery,Synthetic demonstration sample
+358,Daily Bowl,3.5,1650,Electronic City,Fast Food,150,Yes,No,No,Casual Dining,Synthetic demonstration sample
+359,Urban Bowl,4.4,233,Koramangala,"Biryani, Italian",418,No,No,No,Delivery,Synthetic demonstration sample
+360,Savour Garden,4.3,1594,BTM Layout,"South Indian, Fast Food",244,Yes,No,Yes,Delivery,Synthetic demonstration sample
+361,House of Express,3.5,846,Indiranagar,Kerala,399,Yes,Yes,Yes,Delivery,Synthetic demonstration sample
+362,Green Leaf Bowl,3.4,1493,Malleshwaram,Mexican,279,No,No,Yes,Cafe,Synthetic demonstration sample
+363,Corner Express,3.8,301,BTM Layout,Bengali,150,No,No,No,Cafe,Synthetic demonstration sample
+364,Savour Express,4.0,39,HSR Layout,Desserts,299,Yes,Yes,Yes,Cafe,Synthetic demonstration sample
+365,Savour Garden,3.6,1044,Marathahalli,South Indian,782,Yes,Yes,Yes,Cafe,Synthetic demonstration sample
+366,Daily Diner,,1076,Electronic City,"Healthy, Desserts",519,Yes,Yes,Yes,Cafe,Synthetic demonstration sample
+367,Daily Platter,,1196,BTM Layout,"Cafe, North Indian",365,No,Yes,Yes,Casual Dining,Synthetic demonstration sample
+368,Spice Diner,5.0,798,Electronic City,"Cafe, Healthy",347,Yes,No,Yes,Casual Dining,Synthetic demonstration sample
+369,Daily Corner,,456,HSR Layout,Biryani,614,Yes,No,Yes,Delivery,Synthetic demonstration sample
+370,Flavour Grill,4.8,1145,Indiranagar,"Italian, Desserts",359,Yes,No,No,Casual Dining,Synthetic demonstration sample
+371,House of Cafe,3.9,2078,Indiranagar,Mexican,268,Yes,Yes,No,Delivery,Synthetic demonstration sample
+372,Biryani Grill,3.9,432,Electronic City,Cafe,510,Yes,Yes,Yes,Cafe,Synthetic demonstration sample
+373,Savour Grill,3.9,1544,Electronic City,"Desserts, Chinese",280,Yes,No,Yes,Delivery,Synthetic demonstration sample
+374,Corner Cafe,3.3,1580,HSR Layout,"Italian, Fast Food",601,Yes,Yes,No,Cloud Kitchen,Synthetic demonstration sample
+375,Flavour Garden,3.4,1313,Electronic City,Chinese,513,Yes,Yes,No,Casual Dining,Synthetic demonstration sample
+376,Cloud Express,3.9,1862,Indiranagar,Biryani,230,Yes,No,No,Cafe,Synthetic demonstration sample
+377,Cloud Crust,3.8,734,Indiranagar,"Bengali, Andhra",716,Yes,No,No,Cloud Kitchen,Synthetic demonstration sample
+378,Savour Crust,4.1,706,Koramangala,Bengali,150,Yes,No,No,Quick Bites,Synthetic demonstration sample
+379,Bangalore Table,4.2,1115,Koramangala,"Chinese, Bengali",499,Yes,No,No,Cloud Kitchen,Synthetic demonstration sample
+380,The Royal Diner,4.1,1050,BTM Layout,"Chinese, North Indian",494,Yes,Yes,No,Quick Bites,Synthetic demonstration sample
+381,The Royal Crust,,360,Electronic City,"Mexican, Italian",168,No,No,No,Casual Dining,Synthetic demonstration sample
+382,Daily Table,,718,HSR Layout,"Andhra, Healthy",694,No,No,Yes,Cloud Kitchen,Synthetic demonstration sample
+383,Corner Crust,3.8,745,Electronic City,"Italian, Fast Food",309,No,No,No,Delivery,Synthetic demonstration sample
+384,Green Leaf Grill,3.4,1518,Jayanagar,"Cafe, Biryani",528,Yes,No,Yes,Casual Dining,Synthetic demonstration sample
+385,House of Grill,3.3,1974,Marathahalli,"Fast Food, North Indian",346,Yes,No,No,Delivery,Synthetic demonstration sample
+386,The Royal Eats,4.0,1616,Marathahalli,"Biryani, Desserts",300,Yes,No,No,Delivery,Synthetic demonstration sample
+387,Fresh Bowl,3.8,790,Jayanagar,Fast Food,307,Yes,No,No,Cafe,Synthetic demonstration sample
+388,Fresh Cafe,4.9,110,Bannerghatta Road,"Continental, North Indian",719,Yes,No,Yes,Casual Dining,Synthetic demonstration sample
+389,House of Kitchen,4.2,2061,Koramangala,"Chinese, Fast Food",466,Yes,No,No,Casual Dining,Synthetic demonstration sample
+390,Savour Kitchen,4.1,807,Indiranagar,Fast Food,803,Yes,No,No,Casual Dining,Synthetic demonstration sample
+391,House of Bowl,5.0,835,BTM Layout,Kerala,415,Yes,No,Yes,Cloud Kitchen,Synthetic demonstration sample
+392,Flavour Express,3.7,192,BTM Layout,Healthy,498,Yes,No,Yes,Cafe,Synthetic demonstration sample
+393,Savour Table,3.6,482,HSR Layout,Cafe,609,Yes,No,Yes,Delivery,Synthetic demonstration sample
+394,House of Bowl,3.9,1966,Koramangala,Bengali,654,Yes,No,Yes,Delivery,Synthetic demonstration sample
+395,Spice Table,4.1,459,Marathahalli,Kerala,668,No,No,Yes,Cafe,Synthetic demonstration sample
+396,Bangalore Platter,4.4,1046,Electronic City,"Andhra, Kerala",202,Yes,No,Yes,Cloud Kitchen,Synthetic demonstration sample
+397,Green Leaf Corner,,676,HSR Layout,"Desserts, Cafe",401,Yes,Yes,Yes,Cafe,Synthetic demonstration sample
+398,Biryani Diner,3.8,96,Electronic City,North Indian,150,Yes,Yes,No,Delivery,Synthetic demonstration sample
+399,The Royal Bowl,3.6,1179,BTM Layout,"Biryani, Mexican",415,Yes,Yes,No,Casual Dining,Synthetic demonstration sample
+400,Corner Garden,3.9,1611,Whitefield,"Italian, South Indian",386,Yes,No,No,Delivery,Synthetic demonstration sample
+401,Cloud Express,4.4,347,Koramangala,North Indian,656,Yes,No,No,Cafe,Synthetic demonstration sample
+402,Flavour Bowl,,1264,Indiranagar,Italian,181,Yes,Yes,No,Cloud Kitchen,Synthetic demonstration sample
+403,Biryani Table,3.4,1720,HSR Layout,"Biryani, Fast Food",150,Yes,No,No,Cloud Kitchen,Synthetic demonstration sample
+404,Cloud Table,3.7,667,Koramangala,Chinese,305,Yes,No,No,Cafe,Synthetic demonstration sample
+405,Spice Eats,3.5,1005,BTM Layout,Kerala,475,Yes,No,Yes,Cafe,Synthetic demonstration sample
+406,Fresh Kitchen,3.9,1185,Marathahalli,"Continental, Bengali",474,Yes,Yes,No,Cafe,Synthetic demonstration sample
+407,Biryani Cafe,3.5,2114,Indiranagar,Kerala,491,Yes,No,Yes,Casual Dining,Synthetic demonstration sample
+408,Spice Platter,,1250,Whitefield,"Fast Food, Healthy",479,Yes,No,No,Cloud Kitchen,Synthetic demonstration sample
+409,Corner Garden,3.3,410,Whitefield,Continental,380,Yes,No,No,Cafe,Synthetic demonstration sample
+410,Urban Grill,3.6,66,Marathahalli,"Italian, South Indian",515,Yes,No,No,Delivery,Synthetic demonstration sample
+411,House of Garden,4.4,1629,Whitefield,"Cafe, Biryani",651,Yes,Yes,Yes,Cloud Kitchen,Synthetic demonstration sample
+412,Fresh Bowl,4.3,221,Jayanagar,"Kerala, Chinese",344,Yes,No,Yes,Casual Dining,Synthetic demonstration sample
+413,Flavour Diner,3.9,823,Whitefield,Continental,185,Yes,Yes,No,Cloud Kitchen,Synthetic demonstration sample
+414,Spice Table,4.2,1754,Marathahalli,Healthy,654,Yes,No,Yes,Cafe,Synthetic demonstration sample
+415,Spice Diner,3.8,617,Whitefield,Cafe,697,Yes,Yes,Yes,Quick Bites,Synthetic demonstration sample
+416,Corner Bowl,,1198,Koramangala,"Andhra, Desserts",1027,Yes,No,Yes,Cafe,Synthetic demonstration sample
+417,Green Leaf Platter,3.6,1998,HSR Layout,"Andhra, Biryani",166,Yes,Yes,Yes,Delivery,Synthetic demonstration sample
+418,Urban Bowl,,1131,Malleshwaram,"North Indian, South Indian",446,Yes,Yes,No,Cafe,Synthetic demonstration sample
+419,Cloud Corner,4.7,2102,Koramangala,"North Indian, Andhra",150,No,No,Yes,Casual Dining,Synthetic demonstration sample
+420,Cloud Corner,3.6,182,HSR Layout,Mexican,194,Yes,Yes,No,Cafe,Synthetic demonstration sample
+421,Urban Crust,5.0,2073,Marathahalli,Cafe,470,Yes,No,Yes,Quick Bites,Synthetic demonstration sample
+422,Daily Garden,3.4,379,Malleshwaram,"Fast Food, Bengali",792,No,No,No,Cloud Kitchen,Synthetic demonstration sample
+423,Green Leaf Garden,3.6,559,HSR Layout,"Desserts, Fast Food",672,Yes,No,Yes,Casual Dining,Synthetic demonstration sample
+424,Biryani Cafe,3.8,614,Jayanagar,Andhra,354,Yes,No,Yes,Quick Bites,Synthetic demonstration sample
+425,Savour Eats,3.9,1325,Whitefield,Cafe,509,Yes,No,Yes,Cafe,Synthetic demonstration sample
+426,Biryani Diner,4.6,1113,Whitefield,"Kerala, Chinese",615,Yes,Yes,Yes,Quick Bites,Synthetic demonstration sample
+427,Cloud Cafe,3.9,1940,Marathahalli,South Indian,216,No,No,Yes,Casual Dining,Synthetic demonstration sample
+428,Daily Diner,3.8,1125,Whitefield,"Biryani, Continental",482,Yes,Yes,No,Cloud Kitchen,Synthetic demonstration sample
+429,Corner Eats,3.1,1771,Bannerghatta Road,Continental,696,Yes,No,Yes,Delivery,Synthetic demonstration sample
+430,Spice Express,3.3,1869,Bannerghatta Road,"Mexican, Kerala",488,Yes,No,No,Quick Bites,Synthetic demonstration sample
+431,Fresh Corner,3.8,1820,Malleshwaram,"Bengali, Andhra",672,Yes,No,No,Quick Bites,Synthetic demonstration sample
+432,Corner Express,4.1,483,Malleshwaram,"Chinese, Andhra",187,Yes,No,No,Cloud Kitchen,Synthetic demonstration sample
+433,Corner Cafe,3.2,389,Indiranagar,"Chinese, Kerala",952,Yes,Yes,No,Quick Bites,Synthetic demonstration sample
+434,Green Leaf Eats,3.1,2115,Electronic City,"Healthy, Mexican",324,Yes,Yes,Yes,Casual Dining,Synthetic demonstration sample
+435,Corner Kitchen,3.6,612,Marathahalli,Desserts,496,Yes,No,Yes,Cloud Kitchen,Synthetic demonstration sample
+436,Bangalore Corner,,1056,Jayanagar,"Healthy, Chinese",473,Yes,Yes,Yes,Cloud Kitchen,Synthetic demonstration sample
+437,Flavour Grill,3.9,345,HSR Layout,Biryani,291,Yes,No,Yes,Casual Dining,Synthetic demonstration sample
+438,Fresh Table,4.1,152,Indiranagar,"Chinese, Andhra",484,No,Yes,No,Cloud Kitchen,Synthetic demonstration sample
+440,Fresh Table,3.7,1948,BTM Layout,"Italian, Bengali",440,Yes,No,No,Casual Dining,Synthetic demonstration sample
+441,House of Platter,3.8,379,Bannerghatta Road,"North Indian, Kerala",662,Yes,No,No,Cafe,Synthetic demonstration sample
+442,Bangalore Cafe,3.1,2053,Jayanagar,Mexican,150,No,Yes,No,Cafe,Synthetic demonstration sample
+443,Savour Kitchen,3.7,869,HSR Layout,"North Indian, Mexican",433,Yes,No,No,Casual Dining,Synthetic demonstration sample
+444,Cloud Kitchen,4.0,1249,Indiranagar,"Healthy, Fast Food",559,Yes,No,Yes,Cloud Kitchen,Synthetic demonstration sample
+445,Bangalore Corner,3.6,1404,Bannerghatta Road,Desserts,497,Yes,No,Yes,Cloud Kitchen,Synthetic demonstration sample
+446,Urban Express,3.5,1715,Whitefield,"Healthy, Mexican",657,Yes,No,Yes,Cafe,Synthetic demonstration sample
+447,Urban Table,,1468,Malleshwaram,"Mexican, Healthy",372,No,No,Yes,Casual Dining,Synthetic demonstration sample
+448,Cloud Platter,4.4,1282,Bannerghatta Road,"Desserts, Healthy",676,Yes,No,Yes,Cloud Kitchen,Synthetic demonstration sample
+449,Urban Diner,4.2,479,HSR Layout,"Cafe, Fast Food",548,No,No,Yes,Quick Bites,Synthetic demonstration sample
+450,House of Bowl,3.5,2164,Electronic City,"Mexican, Cafe",636,No,No,No,Casual Dining,Synthetic demonstration sample
+451,Urban Crust,3.3,36,HSR Layout,"Andhra, Bengali",450,No,No,Yes,Cafe,Synthetic demonstration sample
+452,Spice Diner,3.5,1298,Electronic City,"North Indian, Italian",317,Yes,No,No,Cloud Kitchen,Synthetic demonstration sample
+453,Flavour Table,,2125,Koramangala,"Fast Food, Cafe",1050,Yes,No,No,Cafe,Synthetic demonstration sample
+454,Daily Kitchen,,1837,Bannerghatta Road,"Biryani, Cafe",310,Yes,Yes,Yes,Cloud Kitchen,Synthetic demonstration sample
+455,Spice Platter,3.4,1846,BTM Layout,Chinese,593,Yes,No,No,Quick Bites,Synthetic demonstration sample
+456,Daily Platter,3.6,1886,Electronic City,"Desserts, Italian",560,Yes,No,Yes,Casual Dining,Synthetic demonstration sample
+457,House of Table,4.3,771,Whitefield,Italian,469,Yes,Yes,No,Cloud Kitchen,Synthetic demonstration sample
+458,Savour Platter,4.3,541,Koramangala,"Cafe, Chinese",536,Yes,No,Yes,Quick Bites,Synthetic demonstration sample
+459,Cloud Diner,4.2,671,Jayanagar,"Mexican, Healthy",227,Yes,No,No,Cloud Kitchen,Synthetic demonstration sample
+460,Corner Garden,4.6,339,Bannerghatta Road,"Kerala, Andhra",460,No,Yes,Yes,Delivery,Synthetic demonstration sample
+461,The Royal Crust,,1682,Electronic City,Cafe,441,Yes,No,Yes,Cloud Kitchen,Synthetic demonstration sample
+462,Daily Kitchen,4.0,589,Marathahalli,Continental,543,Yes,No,No,Cloud Kitchen,Synthetic demonstration sample
+463,Daily Grill,4.0,1316,Malleshwaram,"Fast Food, Healthy",386,No,No,No,Cafe,Synthetic demonstration sample
+464,Flavour Kitchen,,1224,Koramangala,"Desserts, Mexican",476,Yes,No,Yes,Cafe,Synthetic demonstration sample
+465,Savour Eats,4.6,1634,Koramangala,"Italian, North Indian",618,Yes,Yes,No,Casual Dining,Synthetic demonstration sample
+466,Daily Cafe,3.5,1728,Electronic City,"Chinese, Continental",483,Yes,Yes,No,Quick Bites,Synthetic demonstration sample
+467,Daily Eats,,576,Whitefield,Andhra,178,No,No,Yes,Delivery,Synthetic demonstration sample
+468,Green Leaf Eats,4.3,1595,BTM Layout,"Desserts, Mexican",150,Yes,No,Yes,Casual Dining,Synthetic demonstration sample
+469,The Royal Garden,3.8,175,Malleshwaram,"Fast Food, Desserts",478,Yes,No,No,Casual Dining,Synthetic demonstration sample
+470,Spice Corner,3.3,340,Malleshwaram,Italian,576,Yes,No,No,Quick Bites,Synthetic demonstration sample
+471,Flavour Corner,3.2,64,Malleshwaram,Kerala,162,Yes,No,Yes,Cafe,Synthetic demonstration sample
+472,Green Leaf Garden,,1086,Jayanagar,"Fast Food, Kerala",743,Yes,No,No,Delivery,Synthetic demonstration sample
+473,Fresh Grill,3.8,1158,Indiranagar,"Fast Food, Chinese",150,Yes,Yes,No,Casual Dining,Synthetic demonstration sample
+474,House of Express,4.1,987,Bannerghatta Road,"Andhra, Continental",358,No,No,Yes,Quick Bites,Synthetic demonstration sample
+475,Spice Crust,4.3,1711,Whitefield,Desserts,613,Yes,No,Yes,Casual Dining,Synthetic demonstration sample
+476,Bangalore Eats,,495,Bannerghatta Road,Andhra,573,Yes,No,Yes,Delivery,Synthetic demonstration sample
+477,House of Corner,4.1,2192,HSR Layout,Bengali,380,Yes,No,Yes,Delivery,Synthetic demonstration sample
+478,Daily Grill,2.9,1788,Indiranagar,South Indian,175,Yes,Yes,Yes,Quick Bites,Synthetic demonstration sample
+479,Biryani Diner,4.0,1010,Jayanagar,Healthy,176,Yes,No,Yes,Casual Dining,Synthetic demonstration sample
+480,Cloud Diner,3.8,420,Marathahalli,"Mexican, North Indian",440,Yes,Yes,No,Quick Bites,Synthetic demonstration sample
+481,The Royal Bowl,3.1,518,Indiranagar,"Desserts, Healthy",312,No,Yes,Yes,Delivery,Synthetic demonstration sample
+482,Fresh Eats,4.4,330,Whitefield,South Indian,474,Yes,No,Yes,Cafe,Synthetic demonstration sample
+483,Fresh Cafe,4.0,1611,Jayanagar,Chinese,446,Yes,No,Yes,Casual Dining,Synthetic demonstration sample
+484,Bangalore Platter,4.2,1786,Bannerghatta Road,"Bengali, Mexican",616,Yes,Yes,No,Quick Bites,Synthetic demonstration sample
+485,Daily Eats,3.9,23,Bannerghatta Road,"Andhra, Continental",652,Yes,No,Yes,Cloud Kitchen,Synthetic demonstration sample
+486,Corner Corner,3.9,307,Bannerghatta Road,"North Indian, Italian",239,Yes,No,Yes,Cafe,Synthetic demonstration sample
+487,Cloud Bowl,3.0,391,Marathahalli,"Healthy, North Indian",150,No,No,Yes,Cafe,Synthetic demonstration sample
+488,Daily Platter,3.7,1244,HSR Layout,Chinese,820,Yes,Yes,No,Cloud Kitchen,Synthetic demonstration sample
+489,Daily Grill,3.2,2023,HSR Layout,"Chinese, North Indian",455,Yes,No,No,Cloud Kitchen,Synthetic demonstration sample
+490,Flavour Corner,3.7,504,Indiranagar,"North Indian, Bengali",578,No,No,No,Delivery,Synthetic demonstration sample
+491,Urban Corner,3.8,599,Whitefield,Andhra,528,No,No,Yes,Casual Dining,Synthetic demonstration sample
+492,Biryani Bowl,3.3,418,Whitefield,"North Indian, South Indian",788,Yes,Yes,Yes,Cloud Kitchen,Synthetic demonstration sample
+493,Corner Crust,4.0,1401,Bannerghatta Road,Kerala,552,Yes,Yes,Yes,Delivery,Synthetic demonstration sample
+494,Green Leaf Eats,4.0,730,Malleshwaram,"Chinese, Italian",546,Yes,No,Yes,Casual Dining,Synthetic demonstration sample
+495,Bangalore Bowl,3.9,1560,Electronic City,Biryani,469,Yes,Yes,Yes,Quick Bites,Synthetic demonstration sample
+496,Flavour Corner,3.3,539,Bannerghatta Road,"Fast Food, Italian",492,Yes,No,No,Delivery,Synthetic demonstration sample
+497,Urban Express,3.7,1253,Indiranagar,"Desserts, Continental",484,Yes,Yes,Yes,Delivery,Synthetic demonstration sample
+498,Daily Diner,3.8,1921,Koramangala,"Desserts, Italian",875,Yes,Yes,Yes,Casual Dining,Synthetic demonstration sample
+499,Cloud Garden,3.8,1511,Electronic City,"Continental, Andhra",444,Yes,No,No,Quick Bites,Synthetic demonstration sample
+500,The Royal Diner,4.6,2006,Koramangala,"Andhra, Mexican",777,Yes,No,Yes,Cafe,Synthetic demonstration sample
+501,Corner Eats,3.6,471,BTM Layout,Biryani,505,No,No,Yes,Casual Dining,Synthetic demonstration sample
+502,Savour Table,4.0,905,Koramangala,Continental,831,Yes,No,No,Cafe,Synthetic demonstration sample
+503,Savour Cafe,,579,Jayanagar,"Biryani, North Indian",433,Yes,Yes,No,Cafe,Synthetic demonstration sample
+504,Spice Bowl,3.3,716,Bannerghatta Road,Chinese,272,Yes,No,No,Casual Dining,Synthetic demonstration sample
+505,Spice Garden,4.6,1030,Bannerghatta Road,Continental,382,No,No,No,Quick Bites,Synthetic demonstration sample
+506,House of Platter,3.3,1763,BTM Layout,"North Indian, Mexican",385,No,No,No,Casual Dining,Synthetic demonstration sample
+507,Daily Bowl,3.4,912,Koramangala,Mexican,494,Yes,No,No,Casual Dining,Synthetic demonstration sample
+508,Savour Cafe,3.2,1919,Electronic City,Italian,150,Yes,No,No,Cloud Kitchen,Synthetic demonstration sample
+509,Fresh Platter,,2194,Indiranagar,Italian,289,No,No,No,Casual Dining,Synthetic demonstration sample
+510,The Royal Eats,3.7,1510,Koramangala,Desserts,575,Yes,No,Yes,Cafe,Synthetic demonstration sample
+511,Flavour Bowl,3.3,858,Marathahalli,Chinese,362,Yes,No,No,Delivery,Synthetic demonstration sample
+512,Savour Grill,4.3,1115,HSR Layout,Kerala,541,Yes,No,Yes,Cloud Kitchen,Synthetic demonstration sample
+513,Daily Platter,4.0,1217,Electronic City,"Mexican, South Indian",193,Yes,No,No,Quick Bites,Synthetic demonstration sample
+514,Corner Cafe,,335,HSR Layout,"Continental, Bengali",652,Yes,No,No,Delivery,Synthetic demonstration sample
+515,Urban Grill,3.8,1440,Indiranagar,"Fast Food, Andhra",439,Yes,Yes,No,Casual Dining,Synthetic demonstration sample
+516,Daily Platter,4.4,1356,Malleshwaram,"Healthy, Desserts",352,Yes,No,Yes,Cloud Kitchen,Synthetic demonstration sample
+517,Fresh Kitchen,4.6,948,Jayanagar,"Desserts, Italian",339,Yes,No,Yes,Casual Dining,Synthetic demonstration sample
+518,Cloud Garden,5.0,648,Bannerghatta Road,Chinese,328,Yes,Yes,Yes,Casual Dining,Synthetic demonstration sample
+519,Green Leaf Express,2.7,625,HSR Layout,Mexican,208,Yes,No,No,Cloud Kitchen,Synthetic demonstration sample
+520,Corner Grill,3.7,2098,Electronic City,"Kerala, Continental",483,Yes,No,Yes,Delivery,Synthetic demonstration sample
+521,Urban Cafe,3.6,480,Whitefield,Kerala,661,Yes,Yes,Yes,Quick Bites,Synthetic demonstration sample
+522,Spice Garden,3.9,245,BTM Layout,Desserts,334,Yes,No,Yes,Cafe,Synthetic demonstration sample
+523,Biryani Garden,2.8,2116,HSR Layout,"North Indian, Mexican",270,Yes,Yes,No,Cafe,Synthetic demonstration sample
+524,Bangalore Express,4.1,69,BTM Layout,Chinese,253,Yes,No,No,Cloud Kitchen,Synthetic demonstration sample
+525,Savour Cafe,2.7,1756,BTM Layout,"Kerala, Chinese",562,No,No,Yes,Casual Dining,Synthetic demonstration sample
+526,Fresh Eats,,1559,HSR Layout,"Fast Food, Desserts",589,Yes,No,No,Delivery,Synthetic demonstration sample
+527,Flavour Platter,4.4,1256,Whitefield,"Biryani, Continental",421,Yes,Yes,No,Quick Bites,Synthetic demonstration sample
+528,Corner Crust,3.4,1198,Whitefield,"Fast Food, Andhra",594,Yes,Yes,No,Cafe,Synthetic demonstration sample
+529,Daily Crust,4.3,1806,Electronic City,South Indian,272,Yes,No,Yes,Quick Bites,Synthetic demonstration sample
+530,Corner Cafe,3.9,259,Marathahalli,Mexican,565,Yes,Yes,No,Cafe,Synthetic demonstration sample
+531,The Royal Express,4.2,2189,BTM Layout,Healthy,318,Yes,No,Yes,Quick Bites,Synthetic demonstration sample
+532,Corner Platter,3.2,1253,Bannerghatta Road,"Kerala, Cafe",678,Yes,No,Yes,Cafe,Synthetic demonstration sample
+533,Spice Cafe,4.2,1413,Whitefield,"North Indian, Cafe",316,Yes,No,Yes,Delivery,Synthetic demonstration sample
+534,The Royal Bowl,3.8,486,Bannerghatta Road,Andhra,212,Yes,No,Yes,Cloud Kitchen,Synthetic demonstration sample
+535,Corner Grill,4.2,2162,Marathahalli,Fast Food,552,Yes,No,No,Casual Dining,Synthetic demonstration sample
+536,Corner Bowl,3.5,879,Whitefield,Italian,413,Yes,No,Yes,Cloud Kitchen,Synthetic demonstration sample
+537,The Royal Grill,,1941,Indiranagar,"Biryani, Italian",390,Yes,No,No,Quick Bites,Synthetic demonstration sample
+538,Fresh Garden,,139,Bannerghatta Road,Biryani,522,Yes,Yes,No,Delivery,Synthetic demonstration sample
+539,Fresh Cafe,4.2,77,Bannerghatta Road,"Biryani, South Indian",634,No,No,No,Quick Bites,Synthetic demonstration sample
+540,Green Leaf Table,4.0,778,HSR Layout,Mexican,180,No,No,No,Delivery,Synthetic demonstration sample
+541,Fresh Express,4.0,576,HSR Layout,"Bengali, Cafe",584,Yes,Yes,No,Cloud Kitchen,Synthetic demonstration sample
+542,Savour Diner,3.1,1838,Koramangala,"Bengali, Healthy",550,No,No,No,Cloud Kitchen,Synthetic demonstration sample
+543,The Royal Cafe,3.9,1814,Marathahalli,"Chinese, Andhra",341,Yes,No,No,Quick Bites,Synthetic demonstration sample
+544,Savour Platter,4.4,1675,Whitefield,"South Indian, Fast Food",335,Yes,No,Yes,Delivery,Synthetic demonstration sample
+545,Savour Corner,2.8,1478,Bannerghatta Road,Fast Food,576,Yes,Yes,No,Cloud Kitchen,Synthetic demonstration sample
+546,Urban Bowl,,141,Koramangala,"South Indian, Mexican",653,Yes,Yes,Yes,Casual Dining,Synthetic demonstration sample
+547,Daily Express,4.4,414,BTM Layout,Desserts,543,Yes,No,Yes,Casual Dining,Synthetic demonstration sample
+548,Urban Eats,4.3,92,Jayanagar,"Healthy, Mexican",445,No,Yes,Yes,Cloud Kitchen,Synthetic demonstration sample
+549,Savour Cafe,3.9,1261,Marathahalli,"Italian, Continental",536,Yes,No,Yes,Quick Bites,Synthetic demonstration sample
+550,Green Leaf Express,3.3,1969,Bannerghatta Road,"Healthy, Mexican",342,Yes,Yes,Yes,Delivery,Synthetic demonstration sample
+551,Urban Cafe,,271,BTM Layout,Desserts,420,No,No,Yes,Delivery,Synthetic demonstration sample
+552,Savour Table,4.0,1433,Indiranagar,Kerala,503,Yes,Yes,Yes,Casual Dining,Synthetic demonstration sample
+553,Flavour Table,4.0,1402,Jayanagar,"Desserts, Kerala",609,Yes,No,Yes,Cloud Kitchen,Synthetic demonstration sample
+554,Savour Table,4.6,111,Bannerghatta Road,Mexican,407,Yes,No,No,Quick Bites,Synthetic demonstration sample
+555,Savour Diner,3.4,1246,HSR Layout,"Cafe, Italian",528,Yes,No,Yes,Quick Bites,Synthetic demonstration sample
+556,Corner Garden,4.4,945,Malleshwaram,"Biryani, North Indian",445,Yes,No,No,Quick Bites,Synthetic demonstration sample
+557,Fresh Eats,4.7,1256,Bannerghatta Road,"Kerala, Bengali",519,Yes,No,Yes,Cloud Kitchen,Synthetic demonstration sample
+558,Flavour Cafe,4.1,759,BTM Layout,Fast Food,150,Yes,Yes,No,Cloud Kitchen,Synthetic demonstration sample
+559,Cloud Corner,3.0,265,Jayanagar,"Healthy, Desserts",711,Yes,Yes,Yes,Cafe,Synthetic demonstration sample
+560,Fresh Crust,3.2,1113,BTM Layout,"Bengali, South Indian",184,Yes,No,No,Quick Bites,Synthetic demonstration sample
+561,Spice Cafe,3.4,1806,Whitefield,"Biryani, Italian",584,Yes,Yes,No,Cafe,Synthetic demonstration sample
+562,Cloud Garden,,101,Malleshwaram,Chinese,877,Yes,Yes,No,Cloud Kitchen,Synthetic demonstration sample
+563,Biryani Platter,4.5,595,Marathahalli,Healthy,791,Yes,Yes,Yes,Delivery,Synthetic demonstration sample
+564,Savour Platter,4.1,1303,Malleshwaram,"Fast Food, South Indian",539,Yes,No,No,Casual Dining,Synthetic demonstration sample
+565,Cloud Platter,4.0,249,Whitefield,"South Indian, Cafe",334,No,No,Yes,Cloud Kitchen,Synthetic demonstration sample
+566,Cloud Grill,3.1,1506,Electronic City,"Healthy, Fast Food",681,Yes,No,Yes,Delivery,Synthetic demonstration sample
+567,Daily Platter,3.7,1001,Indiranagar,Italian,586,Yes,No,No,Quick Bites,Synthetic demonstration sample
+568,Fresh Bowl,4.5,1629,Malleshwaram,"Italian, Continental",154,No,No,No,Cafe,Synthetic demonstration sample
+569,The Royal Corner,3.5,1684,HSR Layout,Italian,773,Yes,No,No,Cafe,Synthetic demonstration sample
+570,Flavour Platter,3.3,1461,BTM Layout,"Italian, Chinese",341,Yes,No,No,Quick Bites,Synthetic demonstration sample
+571,The Royal Bowl,4.2,1271,Whitefield,"Healthy, Andhra",613,Yes,No,Yes,Casual Dining,Synthetic demonstration sample
+572,Daily Garden,4.1,566,Bannerghatta Road,"Healthy, Cafe",150,No,No,Yes,Casual Dining,Synthetic demonstration sample
+573,Flavour Crust,,939,Koramangala,"Bengali, Continental",1005,Yes,Yes,Yes,Quick Bites,Synthetic demonstration sample
+574,Green Leaf Garden,4.1,1085,Electronic City,"Biryani, Chinese",616,Yes,No,No,Cloud Kitchen,Synthetic demonstration sample
+575,Fresh Grill,4.4,800,Electronic City,Italian,590,Yes,No,No,Cloud Kitchen,Synthetic demonstration sample
+576,Green Leaf Kitchen,3.5,758,HSR Layout,"Desserts, Fast Food",489,Yes,Yes,Yes,Delivery,Synthetic demonstration sample
+577,Corner Eats,3.7,1940,Electronic City,"Biryani, Andhra",353,Yes,No,No,Cloud Kitchen,Synthetic demonstration sample
+578,Biryani Crust,4.0,981,Bannerghatta Road,"Fast Food, Desserts",592,No,No,No,Quick Bites,Synthetic demonstration sample
+579,Urban Garden,4.3,1539,Indiranagar,"Fast Food, Continental",484,Yes,Yes,No,Cloud Kitchen,Synthetic demonstration sample
+580,Green Leaf Corner,,1086,Marathahalli,"Continental, Cafe",379,No,No,Yes,Cafe,Synthetic demonstration sample
+581,Green Leaf Table,4.7,1100,BTM Layout,Fast Food,379,Yes,No,No,Casual Dining,Synthetic demonstration sample
+582,Urban Corner,3.5,793,Malleshwaram,Italian,372,Yes,No,No,Cloud Kitchen,Synthetic demonstration sample
+583,Green Leaf Bowl,3.8,1894,Koramangala,"Continental, Cafe",898,Yes,Yes,No,Cafe,Synthetic demonstration sample
+584,Flavour Garden,3.3,889,Whitefield,"Italian, Mexican",593,Yes,No,No,Casual Dining,Synthetic demonstration sample
+585,Biryani Bowl,4.0,519,Electronic City,"Healthy, Cafe",645,No,Yes,Yes,Quick Bites,Synthetic demonstration sample
+586,Urban Crust,3.9,1123,Electronic City,Italian,162,Yes,No,Yes,Delivery,Synthetic demonstration sample
+587,Biryani Eats,3.5,247,Whitefield,Biryani,531,Yes,Yes,No,Casual Dining,Synthetic demonstration sample
+588,Daily Cafe,4.6,1187,BTM Layout,"South Indian, Fast Food",561,Yes,No,Yes,Cloud Kitchen,Synthetic demonstration sample
+589,Bangalore Corner,4.0,1525,Jayanagar,Healthy,403,No,No,Yes,Delivery,Synthetic demonstration sample
+590,Flavour Table,3.2,1798,Bannerghatta Road,"Bengali, Continental",532,No,No,Yes,Casual Dining,Synthetic demonstration sample
+591,Fresh Cafe,,1811,Electronic City,Mexican,258,No,No,No,Cafe,Synthetic demonstration sample
+592,Savour Bowl,3.9,204,HSR Layout,"Mexican, Healthy",592,Yes,No,No,Cafe,Synthetic demonstration sample
+593,Savour Kitchen,3.8,1915,Marathahalli,Fast Food,430,Yes,No,No,Cafe,Synthetic demonstration sample
+594,House of Cafe,3.3,1105,Marathahalli,Desserts,436,Yes,Yes,Yes,Delivery,Synthetic demonstration sample
+595,Bangalore Corner,,1637,Jayanagar,Italian,424,Yes,No,Yes,Delivery,Synthetic demonstration sample
+596,Green Leaf Kitchen,3.8,1637,Electronic City,Fast Food,551,Yes,No,Yes,Casual Dining,Synthetic demonstration sample
+597,Green Leaf Corner,,801,Indiranagar,"Biryani, Chinese",412,Yes,Yes,No,Casual Dining,Synthetic demonstration sample
+598,Daily Platter,,1624,Electronic City,"Continental, Mexican",299,Yes,No,Yes,Cloud Kitchen,Synthetic demonstration sample
+599,Biryani Platter,3.8,1657,Bannerghatta Road,Desserts,488,Yes,No,Yes,Cloud Kitchen,Synthetic demonstration sample
+600,Daily Eats,4.0,280,HSR Layout,"Andhra, North Indian",344,No,Yes,Yes,Delivery,Synthetic demonstration sample
